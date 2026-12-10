@@ -1,0 +1,55 @@
+{
+  "selected": "T1",
+  "tie_on_all_keys": [],
+  "ranking": [
+    {
+      "template": "T1",
+      "min_format_compliance": 0.44,
+      "min_no_answer_ok": 0.6,
+      "min_accuracy": 0.84,
+      "mean_out_tokens": 49.34444444444444
+    },
+    {
+      "template": "T2",
+      "min_format_compliance": 0.44,
+      "min_no_answer_ok": 0.6,
+      "min_accuracy": 0.8,
+      "mean_out_tokens": 49.68888888888889
+    },
+    {
+      "template": "T3",
+      "min_format_compliance": 0.24,
+      "min_no_answer_ok": 0.8,
+      "min_accuracy": 0.76,
+      "mean_out_tokens": 40.24444444444445
+    },
+    {
+      "template": "T4",
+      "min_format_compliance": 0.2,
+      "min_no_answer_ok": 0.8,
+      "min_accuracy": 0.88,
+      "mean_out_tokens": 46.05555555555555
+    }
+  ],
+  "rule": "세 모델 준수율 최솟값 최대 → 무응답 적절성 최솟값 → 정확도 최솟값 → 평균 출력 길이(짧은 쪽). 준수율 분모 25문항(정답 없음 제외), 엄격 형식 [근거: 문서 N, 제N조/별표]",
+  "decisions": [
+    "④",
+    "㊺"
+  ],
+  "files": {
+    "C:\\labex\\runs\\pilot\\template_select\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko__T1.jsonl": "064f4ac377cc64f10981a20107d77763ab41f557bbc65d2fe9a2d00b95695c3f",
+    "C:\\labex\\runs\\pilot\\template_select\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko__T2.jsonl": "a7a56f31eff2de8b2d964cbbed9623eda9ecd2ddef6b4f8c19d6e4a357a3033b",
+    "C:\\labex\\runs\\pilot\\template_select\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko__T3.jsonl": "2621eb0c9c8d71f8fa55600ec3897dbc16a21aeed8cfb3a34f8c2698ef665402",
+    "C:\\labex\\runs\\pilot\\template_select\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko__T4.jsonl": "d2ae67d1ff734da1ad4393e0b62c59a10a1ed662e9ebf79711cba07fc43d89db",
+    "C:\\labex\\runs\\pilot\\template_select\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko__T1.jsonl": "115c1c464349a4524b7e03db1614ca84fade661d04c4bd17d67554baf411a7ca",
+    "C:\\labex\\runs\\pilot\\template_select\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko__T2.jsonl": "56f63af8a686505601ea6ce820673791a9ae7f700bb7d112b97fc2dba7c280f5",
+    "C:\\labex\\runs\\pilot\\template_select\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko__T3.jsonl": "d845d8328e683b7076873a7687c4d1a0673206d56c9314e9f0a3532875caf736",
+    "C:\\labex\\runs\\pilot\\template_select\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko__T4.jsonl": "9241ce943daa2375cf35c36dc7afb88add1ae4c3b8fad8ec1873a4e28de2b71c",
+    "C:\\labex\\runs\\pilot\\template_select\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko__T1.jsonl": "e5b037d9a750223bc398ac651eeca30e2114d5575e7041933ecd0851fadb7a62",
+    "C:\\labex\\runs\\pilot\\template_select\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko__T2.jsonl": "119124d66a5c34a5cfce9250483a680ce9b3841d435109d6a1af6bf0d286610c",
+    "C:\\labex\\runs\\pilot\\template_select\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko__T3.jsonl": "7c5929ae954ee8e291fe3d4045b8984ef6f38323bdf4959b86efd90ad50aecc1",
+    "C:\\labex\\runs\\pilot\\template_select\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko__T4.jsonl": "f0c90ef1aa39694c55f99d7c8442d58e8117d08af16c7bbba41759cb446e3c50"
+  },
+  "script_sha256": "b723f86b6fb4f46798077adf9d0a2d65267cece67864894532958b4da048efbc",
+  "created": "2026-10-14T14:26:34"
+}

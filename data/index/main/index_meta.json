@@ -1,0 +1,59 @@
+{
+  "created": "2026-10-14T13:22:12",
+  "purpose": "오라클 문맥의 방해 문서 선택용 (답 찾기 아님)",
+  "corpus": {
+    "data\\corpus": "6c2579e08dd63c41edb05985c34511bc0b01ef9f57003b1c1f6f0b19c880e223"
+  },
+  "n_clauses": 1513,
+  "index_text": "clauses.jsonl의 text (개정 주석 제거본, 조 제목 포함). 기관명·규정명은 넣지 않음",
+  "dense": {
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "normalize": true,
+    "max_seq_length": 8192,
+    "dtype": "fp16",
+    "device": "cuda",
+    "batch_size": 4,
+    "max_input_tokens": 2204,
+    "n_truncated": 0,
+    "gpu_peak_mib": 2654
+  },
+  "bm25": {
+    "impl": "rank_bm25.BM25Okapi",
+    "k1": 1.5,
+    "b": 0.75,
+    "epsilon": 0.25,
+    "tokenizer": "kiwipiepy Kiwi() 기본 설정",
+    "keep_tags": [
+      "NNG",
+      "NNP",
+      "NNB",
+      "NR",
+      "SN",
+      "SL",
+      "SH",
+      "XR",
+      "VV",
+      "VA"
+    ],
+    "preprocess": "<br>·표 기호 → 공백, SN 쉼표 제거, SL 소문자"
+  },
+  "fusion": {
+    "method": "RRF",
+    "k": 60,
+    "formula": "sum_r 1/(k + rank_r), rank는 1부터",
+    "source": "Cormack et al., SIGIR 2009"
+  },
+  "packages": {
+    "kiwipiepy": "0.24.0",
+    "kiwipiepy_model": "0.24.0",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.19.0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "huggingface_hub": "1.33.0"
+  },
+  "python": "3.11.17",
+  "script_sha256": "53f063bc7fe4b74592a5a1719cf61bc7f367f42b47f0a17b280dd6945c8b0656"
+}

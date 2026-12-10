@@ -1,0 +1,8 @@
+{
+  "B": 2000,
+  "seed": 20261012,
+  "script_sha256": "f64ee342d2d160b65e88423ddeecf98864490eff31571b7af0e66410a38fd0ab",
+  "g1_labels_sha256": "d29b814ec221bfb5d39b8dd79cc2457b800cc4c48ade55b98675c6939f6fa2e9",
+  "excluded_items": 13,
+  "method_mixed": "BinomialBayesMixedGLM.fit_vb, item random intercept"
+}

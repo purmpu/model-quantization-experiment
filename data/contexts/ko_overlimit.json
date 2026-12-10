@@ -1,0 +1,432 @@
+{
+  "ctx_limit": 8192,
+  "max_new_tokens": 1024,
+  "over": [
+    {
+      "context_id": "MG-017_k10",
+      "model": "qwen3",
+      "input_tokens": 7589,
+      "budget": 7168,
+      "by_template": {
+        "T1": 7557,
+        "T2": 7552,
+        "T3": 7589,
+        "T4": 7552
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1267,
+          "D18-T01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-019_k10",
+      "model": "qwen3",
+      "input_tokens": 9979,
+      "budget": 7168,
+      "by_template": {
+        "T1": 9947,
+        "T2": 9942,
+        "T3": 9979,
+        "T4": 9942
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-019_k10",
+      "model": "exaone",
+      "input_tokens": 8255,
+      "budget": 7168,
+      "by_template": {
+        "T1": 8220,
+        "T2": 8221,
+        "T3": 8255,
+        "T4": 8220
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-019_k10",
+      "model": "gemma3",
+      "input_tokens": 9215,
+      "budget": 7168,
+      "by_template": {
+        "T1": 9181,
+        "T2": 9181,
+        "T3": 9215,
+        "T4": 9181
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-039_k10",
+      "model": "qwen3",
+      "input_tokens": 9373,
+      "budget": 7168,
+      "by_template": {
+        "T1": 9341,
+        "T2": 9336,
+        "T3": 9373,
+        "T4": 9336
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-039_k10",
+      "model": "exaone",
+      "input_tokens": 7838,
+      "budget": 7168,
+      "by_template": {
+        "T1": 7803,
+        "T2": 7804,
+        "T3": 7838,
+        "T4": 7803
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-039_k10",
+      "model": "gemma3",
+      "input_tokens": 8769,
+      "budget": 7168,
+      "by_template": {
+        "T1": 8735,
+        "T2": 8735,
+        "T3": 8769,
+        "T4": 8735
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-040_k10",
+      "model": "qwen3",
+      "input_tokens": 8007,
+      "budget": 7168,
+      "by_template": {
+        "T1": 7975,
+        "T2": 7970,
+        "T3": 8007,
+        "T4": 7970
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ],
+        [
+          1267,
+          "D18-T01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-040_k10",
+      "model": "gemma3",
+      "input_tokens": 7489,
+      "budget": 7168,
+      "by_template": {
+        "T1": 7455,
+        "T2": 7455,
+        "T3": 7489,
+        "T4": 7455
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ],
+        [
+          1267,
+          "D18-T01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-045_k10",
+      "model": "qwen3",
+      "input_tokens": 9427,
+      "budget": 7168,
+      "by_template": {
+        "T1": 9395,
+        "T2": 9390,
+        "T3": 9427,
+        "T4": 9390
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          2129,
+          "D16-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-045_k10",
+      "model": "exaone",
+      "input_tokens": 7883,
+      "budget": 7168,
+      "by_template": {
+        "T1": 7848,
+        "T2": 7849,
+        "T3": 7883,
+        "T4": 7848
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          2129,
+          "D16-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-045_k10",
+      "model": "gemma3",
+      "input_tokens": 8866,
+      "budget": 7168,
+      "by_template": {
+        "T1": 8832,
+        "T2": 8832,
+        "T3": 8866,
+        "T4": 8832
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          2129,
+          "D16-T02-R01"
+        ],
+        [
+          1711,
+          "D13-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-047_k10",
+      "model": "qwen3",
+      "input_tokens": 8887,
+      "budget": 7168,
+      "by_template": {
+        "T1": 8855,
+        "T2": 8850,
+        "T3": 8887,
+        "T4": 8850
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          2129,
+          "D16-T02-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ]
+      ]
+    },
+    {
+      "context_id": "MG-047_k10",
+      "model": "gemma3",
+      "input_tokens": 8124,
+      "budget": 7168,
+      "by_template": {
+        "T1": 8090,
+        "T2": 8090,
+        "T3": 8124,
+        "T4": 8090
+      },
+      "longest_docs": [
+        [
+          2375,
+          "D18-T04-R01"
+        ],
+        [
+          2129,
+          "D16-T02-R01"
+        ],
+        [
+          1942,
+          "D12-T02-R01"
+        ]
+      ]
+    }
+  ],
+  "stats": {
+    "3": {
+      "qwen3": {
+        "input_max": 4010,
+        "input_median": 1031.5,
+        "docs_max": 3857,
+        "headroom_min": 4182
+      },
+      "exaone": {
+        "input_max": 3151,
+        "input_median": 876.5,
+        "docs_max": 2996,
+        "headroom_min": 5041
+      },
+      "gemma3": {
+        "input_max": 3706,
+        "input_median": 899.5,
+        "docs_max": 3572,
+        "headroom_min": 4486
+      }
+    },
+    "5": {
+      "qwen3": {
+        "input_max": 5704,
+        "input_median": 1668.5,
+        "docs_max": 5551,
+        "headroom_min": 2488
+      },
+      "exaone": {
+        "input_max": 4620,
+        "input_median": 1394.0,
+        "docs_max": 4465,
+        "headroom_min": 3572
+      },
+      "gemma3": {
+        "input_max": 5253,
+        "input_median": 1450.0,
+        "docs_max": 5119,
+        "headroom_min": 2939
+      }
+    },
+    "10": {
+      "qwen3": {
+        "input_max": 9979,
+        "input_median": 3386.0,
+        "docs_max": 9826,
+        "headroom_min": -1787
+      },
+      "exaone": {
+        "input_max": 8255,
+        "input_median": 2824.0,
+        "docs_max": 8100,
+        "headroom_min": -63
+      },
+      "gemma3": {
+        "input_max": 9215,
+        "input_median": 2967.5,
+        "docs_max": 9081,
+        "headroom_min": -1023
+      }
+    }
+  }
+}

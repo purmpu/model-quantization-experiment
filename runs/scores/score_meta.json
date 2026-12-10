@@ -1,0 +1,1097 @@
+{
+  "parser_version": "2026-10-17b",
+  "script_sha256": "6ed05029e747f6bac087da5e42265acfd190346527a50358c7b2a4a11f7fa2a2",
+  "decisions": [
+    "㉖",
+    "㉞",
+    "㊱",
+    "㊺",
+    "㊼",
+    "㊽",
+    "57",
+    "63"
+  ],
+  "files": {
+    "exaone3.5-2.4b__w-F16__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__en.jsonl",
+      "src_sha256": "133957a50f5cd0618001dd70ba82eadb231f3d31fe68bce93071ba86a46f8f08",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko.jsonl",
+      "src_sha256": "36e33c4ea4f2e7e9af90cd4d27e7f15f3734090e1066339b5a3a93ba65ad679c",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k3__en.jsonl",
+      "src_sha256": "46ad07324564408970c1278cfb0f072edd4f968e9f0e1879fc1b3254508603f5",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k3__ko.jsonl",
+      "src_sha256": "fe64af7a02a4643fb488e811386ecbc18b843912ae8d3209972930c2989de041",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k5__en.jsonl",
+      "src_sha256": "b689e9fcc350ba669aeb7c330b91163fcf272cbc11b84dcc282ffe36aa671c81",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k5__ko.jsonl",
+      "src_sha256": "360e017b1b0f3418275eea11ed3139f137fc5509b46820886024bac5b90c8274",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__kcb__en.jsonl",
+      "src_sha256": "c2086800a36acfaefe281a7b5a48159a7f2630bf662390906dedd2dc0441dbe2",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-F16__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "8c99257e7dfd9cdf9ba5c62896beeaa9297ecf4b74b6cd7e72fc347060e13365",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-F16__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "e26725a5bf48668685acca044ce0433d173268568f30485f2d3f026d7a591f33",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "3c82e51691c5c425b67c60e56852d9ac7571b596beb2368bb97e38eb8ac6a9e2",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "68e9d67642072e9813d15abd59a4a4a3b3ba1920402db1894772aecbf20d4644",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "a3ae26001be21fe6cfa5062c051810f6780950485668152513854cbfd216dd67",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "87912fbeb2ed8fab0b16fcfb0361ea608b47c7b52727b0d894351ab8429ef57f",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "c4e866af8765933ab98be9bee9881ae81ca9cf6292b0d7518a63be710648a5c9",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "2ff978bf19925f7190558c15ded503ff958f2a38c1f11462c34ec3fa1ed399ed",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "6afcd959d356a076ed1352d903f7b866f3ef6665396180630ee2a2790f95bff2",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "5188cc7a9e007ae161b5976e5c41cf137d7b5e954fdc462672682c7847587f53",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "4d68103a3d6f5d0a5d3bc8be9eeda7015cb7a30b2ffb6dcaffde4ae91d4e85eb",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "dc79dd05a50c70f61ab9198049e4e76e832a6884dd3f584091a0662ce2ee035e",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "b0ec914005bb7226052096552317f98fe5e5a0541d3517a881f664b05bd921d2",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "1117640d43f959e6aba844bc224b7f9ca3484cc79e7e0a2f83f7bf10533aa502",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "abe228a2bcaad9e76f2d213eaee2d62ca5d40930c743530e2e355a20d5d4b7a5",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "a32527d07a6971ef2037651b41d50b56d7da397f1870e0e23c8a2df7e5bf58d6",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "51ff41b576961df7a95ed550ce4f788fb15c69293b03cddf0021511c549a0cc7",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "d4aa05403a8353edb826398a1484d3e69407a603dfa5dd5a9fb7e039a789eb5e",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "e0ea6554499fc753ffb5d5118b2599763424791ce775983993dd874c1ffbdb22",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "427614674f795099f5554cbbe55832c7355eb8b63c560d4e467725b7bdd03d79",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "5eaa6bee70be01c5d9e367b3fb9925279939908576a863357448b42c553d9ef6",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "3ab2aa67bd5405551a7bd4e7953de4f1ceefeca60e8e52e7986c82a8781ed787",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "ec93d68d73c61c06623079424de9bb7a203cafe6c1fd0c979ad3d9e892686578",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "ccae4c3e653e29e4dceffe34ea831ddb03c64248cb1fc7fab1b52348027c5a76",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "8cc6fb97e269ccbe21aa28a36bddba9f566052f1408834d25c864a786588c9ef",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k10__en.jsonl",
+      "src_sha256": "4ca608b2a34e4d95433e3a70b4549add0a1f8755618cd8da22a048c0b537c6ab",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "src_sha256": "ae69c9e8a9d68da4148a3862cb1666647fd0c2e40ba2aab4e7cfc40109ec0511",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k3__en.jsonl",
+      "src_sha256": "d3e801135c74a8e738ee2178aac462c038b66e6f7c053e324cb74452485be3a0",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "src_sha256": "1de63861b77d1ae08057f362758633c08c1687167c5d34bb8f12ab3f4a5ab45f",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k5__en.jsonl",
+      "src_sha256": "98b0e0370ecd4917f5788ff02659d16f4fd98cea51c15eee6141f38fdaa7f4d6",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "src_sha256": "df04545e95d26daa83adf86c44ea97751cf1e7446fe917b90b0d61211957c255",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "src_sha256": "a4dc3ff5c0422644d335367f4ff75be6e4e49296cc73e0825c2f59a9bebca8b8",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "914a756143f757736eb5c01cca6b7dc5fbbc9ab010407614142cc326b8ad2e14",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k10__en.jsonl",
+      "src_sha256": "60227f3fbf2a9e0afafcc3d898a10f9656e13f306cf339ca826e0129a6cfac64",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "src_sha256": "7b9b950ea25543f62579dd87a1e6d4e644e52ba630f886a9fca42338783e26b4",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k3__en.jsonl",
+      "src_sha256": "18b4ee1f44140c7cd649f4917ba95bee225bcc17101bb14ca99281a5739a11f6",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "src_sha256": "4e3070da9dc0f31a9ee355556a2fcd5de5b43b44a149c6842641aac4d001f74d",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k5__en.jsonl",
+      "src_sha256": "d3e6d46f1d293673921800ead92430b1381a676ccb10852045d0c9013007140e",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "src_sha256": "9bac840548144fce9dc3a1696f121284f479336916f1bd73c40c764f01cce212",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "src_sha256": "14c22ae8bb45bfb9ad2343868317b13413988a688202e7ba4bab72d4b08aa660",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "a8158fbd527accc4ff9912bebba5a4b7bc281acd61e1bf9602319438c7e651ee",
+      "out": "C:\\labex\\runs\\scores\\exaone3.5-2.4b\\exaone3.5-2.4b__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__en.jsonl",
+      "src_sha256": "9d998f821aaf3bdd2452b55fa0979b834ae62f0ad75cdcb052cbf702cd5aa98a",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko.jsonl",
+      "src_sha256": "c399b7e35a7cf9a196928e8e7bd8917f661ab34b3d8e2562ccd0d46d82af646e",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k3__en.jsonl",
+      "src_sha256": "b12b9ae7bc97bb6996cc9ef785ca08b0fae8b75fdfdfd4f357d637c876748328",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k3__ko.jsonl",
+      "src_sha256": "00507738a3358fb8c3d912296235365c6a22dbef2252ee195a12ddcb9c75a619",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k5__en.jsonl",
+      "src_sha256": "3e88fc25fce9038b897cef7aee28a93683a0770275a40f1c14eb12240ca6f7dc",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k5__ko.jsonl",
+      "src_sha256": "e6e0960a88035d7c48089c5292cf57d071e1756d535defa58b456e87b5cb9f44",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__kcb__en.jsonl",
+      "src_sha256": "a6fe628d32434cbc7d67c163ddef60900ccef391c4cedcfa2a752d86a02d48c6",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-BF16__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "83db8f8fe7952bb287a7088eb57029f8d828005588ad7b391ef85ce447c274c2",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-BF16__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "ea8a8b115336e107ffd8a2d6e2c43dee628708183664e84554522bb8d76b8630",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "7bb43bebccd97b7101024b505c3fbbecb1d18d208b2537613772beaf05e122e9",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "443207775a49ac3d2d891de6ef9d4dec3d7c6485d94c21a920e61f2ef422d37c",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "2f10ef5439e867cb823523f4dd1ae203039261a0fdce8b27271e4968617fd325",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "9c18c2944409d45bcf67557a66c237a4e738cbbfc6da4171eaaa710b5651b584",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "92a618b9152572c5b41f3e5a194f397234cfe02b4788935fa32ca47bbdcba10d",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "49ee0f86230f16bae998deb8e6b34eb925aca154ca9f72a90d3375216c83b0df",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "d0ba27f95a82ff97c083922cf3b067e92feac0cbbba9ff22ca59c1f619f8fc8a",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "3dfc713bc46f679e029aa62820ae48741c56123bdf2d60e49321bd4eb7f094d6",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "c6590b99197f4fb13e9efa7d110602a07539531125e12104f781cb6bbcde9981",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "398bdcfa03711c6da37b4869268c5aa75997664e87e5ac10830b4adae33f53db",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "13b19d399a7e2a924726d374f5497d21d9e8e7e42bef8ece3712cbf03466f30c",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "d6a3421d89c4794de354715301b2fa2cf340eb78abe837ebaafed6b26e673e47",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "4747b8e6848c4b3e809314248a2d8eda58dfe6516e4c9c505516c99814a004bb",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "bb0e248f3caaee083163ab6ea13fe79a1063ce13b8fcde301c38c4f795a56ec3",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "db3db1e8fc420bd87b63bf070e7c4d6d964eb62c4176651631e6429195b5a926",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__en.jsonl",
+      "src_sha256": "0a7698b90bc42f6f0af60df5141961f43a69241cb7749bcf02d6e642a1480c96",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__ko.jsonl",
+      "src_sha256": "773e526deb89a21914847ee4150d6d8c487033c23019cbc3d9b825f4f3c5a85f",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__en.jsonl",
+      "src_sha256": "11a84f8623d81aa517b0bf4f39e6c7d2dacd69ee18c2beca7e62e62749993087",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__ko.jsonl",
+      "src_sha256": "d992239b387533d98948f5801cda00eff4cfcc0d82fa499721710ff7533d9d7d",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__en.jsonl",
+      "src_sha256": "ebe2c254652f9f75e09736832e6c2343e015b0cadaca225caa2a2bb501f62146",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__ko.jsonl",
+      "src_sha256": "cc8001835792478760dda60800dbfd398d558c7fd485c88ea9916c05ad66a1b5",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q4_K_M__kv-q4_0__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "527ef39272d74eb860a90f1c305bd3939892ac39a91cfbc4c1af79d97d1a0ba5",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "fe39626931b07b6d771f6e611eef4506a342979527dd80d301e719e06fd0a676",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "d7b52a677e60ac2477ad9778fe5b683d9da9187e9e98a62dc94da4e71a385494",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "da6f108b7a896572b78e74c248a6117174e5ca247792d0173284d7024d1af10a",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "e4a16400d651f0783d9c8c61bc30f89d757ae7751bafdea1f4f8be132dd3550f",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "fab26369b39ab2a334e557216479090f2c036b7397351bbb81c578c9e98cf5b9",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "cecd80b1193310eb59369c3f604051cbab303950ae80e8e401fba3aedf6dde87",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "16d038f13d211e81f707fa5e789a752f405b96759d1073e80eeb0834e75b5647",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k10__en.jsonl",
+      "src_sha256": "a01195c56323e4a92f2e43344def2a685605b98e221dab2dfa571efbe96952e7",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "src_sha256": "5ca407c8ddbda32903b2d39b6ed265d8c65edd1b4a535a848c79fb2f35c301a9",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k3__en.jsonl",
+      "src_sha256": "d6496100cbbb657306dfc0045c1e7f267d173813f584833d7095dab53dfbd4b2",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "src_sha256": "95694685f63adf61a02c2a6fd720028beae6a21f793d364e818e9750e73460b5",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k5__en.jsonl",
+      "src_sha256": "cecc277cf624d941efdeb859889983d40645053c852ce5c58073959443bb5894",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "src_sha256": "5d3d3ff821518ef345d6e3446066e16a75b831d5ce00eb56da602c7997362a35",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "src_sha256": "3352521c23e3053510b27cc7689ab381622df55382a4ce7a1592e4f803152905",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q6_K__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "9c802265e55789dd226689d980bf91951c7c2adea2db0e26abbec34574608e43",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k10__en.jsonl",
+      "src_sha256": "60ce234b228fd996c5af8ff667e9982a0995c93a0ba3b5d565bec7b01ba81a3d",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "src_sha256": "d51dcbc0c6c8944d31f648a2bb72f7934c884af52937d84a2b1d9c13f8ea8729",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k3__en.jsonl",
+      "src_sha256": "50b203d97db49b92143f6a8567d1233adfbd74520a52c82352ddfce177d97ca4",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "src_sha256": "a8edf3af33fb14970e667cfae397a91f8270b44c7720f2d1a4d5f701bace7db3",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k5__en.jsonl",
+      "src_sha256": "f54ceb33413d8e4db09e7f1d5ce01a6ecc24362882a420c89a6f5c71286dcc53",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "src_sha256": "47d2e672897c6178e95d179f1809b88af96a523b3ab449d48fd02f80ff87f5a2",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "src_sha256": "7e0a21d16a01a76e75cefe211017a66ff349687d6c2dd56454766902460cf2e0",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "2ac0af3f6b637ab186801920e374b0ef58e7218275d7740267ac23176f4445a9",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k10__en.jsonl",
+      "src_sha256": "1937c11eda5cee6e26e611714fc5376c623dbf10ef539fa792be8eedd7ca5a76",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k10__ko.jsonl",
+      "src_sha256": "bf0b2cdc7d76fa5b10feb6c0f489d533ad109b7dc805c6ee5851b17cbd1a35f5",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k3__en.jsonl",
+      "src_sha256": "ba284e80bcabd720167d0266a2e2cecea639071d95da53828ae77a7959328b28",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k3__ko.jsonl",
+      "src_sha256": "928925ebbe377a5f309c43027808fcc886773fa621faa309e06d951c4b61ef44",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k5__en.jsonl",
+      "src_sha256": "9c88a840419c77dee44f9f338c0daaef874dccee2a61965e000799c1f79b8f97",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q4_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k5__ko.jsonl",
+      "src_sha256": "68eab3e5752ac48975e9add90ed23c3ea8fd39de49e97f0b0342c091abc3d4a8",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q4_0__k5__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k10__en.jsonl",
+      "src_sha256": "93f455688929293da2b9d049c22b13b62c972367fe153c50a899c451cb20e69a",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k10__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k10__ko.jsonl",
+      "src_sha256": "16d6dc23c9300497b9fb6d92d4297a8e00184dfeb835536111367e7694716eba",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k3__en.jsonl",
+      "src_sha256": "6e4b9918cf5cab8021c8710836c69ff9d0d303b9039e4697000db161cb2b2ec2",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k3__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k3__ko.jsonl",
+      "src_sha256": "584069e83919880f0e188e92584c2d4d3768be6a30f9e1bd06ba4426992cd0ef",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k5__en.jsonl",
+      "src_sha256": "c4e060b4ac40f0cfa154a2a17813e26f57f0d4cb385a359ad0c19a8116d2d89b",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k5__en.jsonl",
+      "n": 150
+    },
+    "gemma3-4b-it__w-Q8_0__kv-q8_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k5__ko.jsonl",
+      "src_sha256": "891ef25a77c4fea198222940dae283d22c36656598470a50c300c659b9f55398",
+      "out": "C:\\labex\\runs\\scores\\gemma3-4b-it\\gemma3-4b-it__w-Q8_0__kv-q8_0__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-BF16__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__en.jsonl",
+      "src_sha256": "38b0426f909db1ab7cc981dec523b100d1e20f8688f7dbe7bc5ce7bac0143cfd",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-BF16__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko.jsonl",
+      "src_sha256": "0e36690abf84a81e02eb06878c8eec4c39cc878ef55e9a7b8af54fee9f1a8d69",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-BF16__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k3__en.jsonl",
+      "src_sha256": "711d3f2170bc87832c5550957669d9bfad23afc1dd1688a5136f217874a6f275",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-BF16__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k3__ko.jsonl",
+      "src_sha256": "0fbc32c2aaf1e7ecf6d0764ec88d560ab5c8969944b79cab2f933c2b7834463a",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-BF16__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k5__en.jsonl",
+      "src_sha256": "063bdc2c36f5e4d5ecc1699b713d7b062d26db88ba01999f5691ae3c9137afdb",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-BF16__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k5__ko.jsonl",
+      "src_sha256": "ea00edaa4e638006277e16494df0112912219e4db1e5bbefa383a185c684f1c2",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-BF16__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__kcb__en.jsonl",
+      "src_sha256": "4c63401ae0411a79b02f5f93064f4773662f74f457302a32f7f5686841b058cc",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-BF16__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "79d80a5815175ccc670c162d9efb9c5b218b09695e3051edfbf88876e2e8f602",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-BF16__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "fa4acfd77d825151d6eff1349b6bcf3c011c05b65e3183cade702c6b9676be3d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "4d541e357710e41ce4bd83d355d10d8bba4db6444650c9d554cfd0a012eee71d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "3fcc8bd76938c2780c7c5e380d91dffb808c6f4acb50f72414afb0a38d3e1659",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "301a73d19de356fa29c2378c5717b978df677f8f94dd4d85e0abcd9ebcfb19af",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "3c1d33c0421f213a55615b6334df402360cb2a828bef812846f7d52cdfc14290",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "80ccc586ed16cc25871123634ac18231e2420e46c626e1a1079e7cc6444b4e51",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "8c787c4d2783d05fcf4fd71ac6b29a2654198d115e908a7264e951c00d549bc4",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q3_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "249b02833e255b7dc228bd32ec08da4e33a4f8c1bf39cd9dc2e6d4a4f9d749c3",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q3_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "4c6695ecc605eefefd554b9029122bfff8538cd5ad374f1b2c7f018813f8f7d3",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "c4268260c784048e93861d3870d31ef9c775f9c49880cd0d54f57dbdd6fe8213",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "3de0b51f6c614b9a77e0b51880f6fd50fc67f7218719ff25a04c9747541bce18",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "3265ca0f7739f9a1b822c6e566c2b20b2c6688628d35bcf573879f3af2551501",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "6178e639349c1b5c6043883150d42eb5acd74d28bd5e28e58d4821c16defa2e3",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "3f8c1f89dcb9f4bc981aff37d381bf58274370361ad97daaaebe5d256852564b",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "d73246e59cc6257c164ade8544fcf0706fd9103cac98e3754115e0fb348e7e86",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "3ef7ccf2067ae4e64ec77baeb65f5e79dd79e65feade2a56e9dd62dde6cea948",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k10__en.jsonl",
+      "src_sha256": "6de7389b083835d2e7dbf22cc7607b8ab84d3e2871350f2144e5009166bbfee1",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k10__ko.jsonl",
+      "src_sha256": "19125eb20b756d5f9c167b8da0a3aca4a9447bb44fc5f8ea33b8503bd53e093f",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k3__en.jsonl",
+      "src_sha256": "f383f629ea031ceee840ff601702969e7a2607d6ca947af1aa182997a332093e",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k3__ko.jsonl",
+      "src_sha256": "6d55c54c13bbf4e3a09e1c28f4534b444e316f982ba49f203f8492f81c2d3ce4",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k5__en.jsonl",
+      "src_sha256": "522ff2549c442e40c98f95ba9e42956e3d00f252ef31bf84ddd8e5386f52e9c7",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q4_K_M__kv-q4_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k5__ko.jsonl",
+      "src_sha256": "a31d488f2e261e8959266727e11b088ef5707e676899cae2011b56383cbd7c65",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q4_K_M__kv-q4_0__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "src_sha256": "11598a8365262b04a0d18ec3e6be92982d7eeef1c39ad94ac077184f5d8b43f2",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "src_sha256": "ddb42e5dd3c16f42940eb1db5bda54f2a28cd34d04aeebad046455832be8dc59",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "src_sha256": "a3014744b607a7ac32241c5dc6155d252fd6ccff683227ef765433ddc4f77fa7",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "src_sha256": "08899c117f8bf2220999b7f097fa94f557b6cd57d737a1246adff08527b66aa4",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "src_sha256": "e24417feb385194c05914ebd2550837176eeedded77d56a45cdf18941e67787b",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "src_sha256": "f4fd6a7a4c73963b4e70bdfeb48da8b04037eb13fbb1a660dcbd35394c333181",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "src_sha256": "451a03c02058c2479a70bbad61fe561360f44529d8d02c3dcb79c84490d5c56d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q5_K_M__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "abaf6ee34e4438712a4b5e9080fe78d5fd98e37cd05c9e9b4811fb164e85f2b5",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q5_K_M__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k10__en.jsonl",
+      "src_sha256": "b3efba4b6b562f8861281d9dea15a54ba0db6d0d927683d03d49c8003cd00925",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "src_sha256": "d109f0aae12bf0cecbb8c86dd9ed4105d1ac5f5cf4bfcf626f0f0cad0c065f34",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k3__en.jsonl",
+      "src_sha256": "42eeae13dd7014730c599f424a2e1f045402c0d1963f3f1c63bb3ac42accd8e9",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "src_sha256": "0efa28711f741b05aeb54020d3a6efb7343b87dcf514d797bce7450360600fe5",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k5__en.jsonl",
+      "src_sha256": "98a5b94f3144af86d5a3f83cdd0e1b8ca282514ca3c3a677b7431ee32daf0fd6",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "src_sha256": "90c1761efc9aacf1495cbda1d3f96093e2e8463f063acdbca77059e150a895c9",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "src_sha256": "82165ad35860c8e7dafe49443f1cfff588ea52aee5aa11e3b54d1cd3a678011e",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q6_K__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "1989ad288fa6c01ea15ff3daa55962e98c92dbeadf2bebfd6d49f2574ac8ffc6",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q6_K__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k10__en.jsonl",
+      "src_sha256": "ae9f1aca87789cb9d26ec4c1c14836bc56482ff19e8193bbca68482c14a82645",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "src_sha256": "60efda44dd309d3e4eda5cc2d4b0e726a8123aa85c43daa901ca9a952a3b4d1c",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k3__en.jsonl",
+      "src_sha256": "9f2afc05f328362a794f4c373143bf03b18ef09950cf3823ea0f8e3f1a3305f9",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "src_sha256": "415b2552df0e889650941f4ad0ae3ae02195590e36f770f356adb54996e85965",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k5__en.jsonl",
+      "src_sha256": "8fd36acb0fce75374a7734c4ae7abcbeab41c412da5ce131f1f032d8f4921b41",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "src_sha256": "cf3be5ed2ec6dad08bf114779e9c08b6b0eaa0c76a039c95fd9baa5cca43737f",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__kcb__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "src_sha256": "62d52aa48efaadaf73dc2b5b7d705c007358b7587df7d354726f0120ab61dbb9",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__kcb__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-f16__kcb__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "src_sha256": "5eea8fb475b65e4f36815970900c1b55740cd8d2e1d6a912d54b51eafaf0147a",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-f16__kcb__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k10__en.jsonl",
+      "src_sha256": "e49e15939262db5a5ade26e0c01fdbc96344ce939064db2b2ee19e050de38a1d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k10__ko.jsonl",
+      "src_sha256": "0710023adc897920fc79ffbd6563dc1fcc8dcbf82621ca29a2ba86983cedb5ec",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k3__en.jsonl",
+      "src_sha256": "cb0b74ca60ef9f306e346bf2c3e7b8ea91d9e97a087a94a6c9f5f985b3e3f32d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k3__ko.jsonl",
+      "src_sha256": "0d08c72fadbdd9a2c5ef1bbfabb9661e0fe33d7572e008b0afda10211054bdd1",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k5__en.jsonl",
+      "src_sha256": "5c268adcfd58d9b1af3ee16acca385cbb5526664e10b57dc70eb12f0c20c41bd",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q4_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k5__ko.jsonl",
+      "src_sha256": "dc4a362ccfcde69ea7052490b04ac40123647774217bd57e7d8f20e66b74e171",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q4_0__k5__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k10__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k10__en.jsonl",
+      "src_sha256": "24313d710508bf934018e60583ba811d3aae8851efa509a59eb3cb409a732b45",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k10__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k10__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k10__ko.jsonl",
+      "src_sha256": "cf6766088d62232a1286cb6dba61397ebf29963273d4b4676c05a1d844b16991",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k10__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k3__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k3__en.jsonl",
+      "src_sha256": "297df37b1b8f174fd533b055a25d83711450bb451edb544ae31d2d9ddd7bc21c",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k3__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k3__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k3__ko.jsonl",
+      "src_sha256": "c98978a1067d62dbb42d52ec49bf0c0ef42d37acfbb611d80628ae7bd04f7e5d",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k3__ko.jsonl",
+      "n": 500
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k5__en": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k5__en.jsonl",
+      "src_sha256": "efb35d3810c02e6a92f1d7f4a584fb188048b18d0b25d294688937ff08dd3e4b",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k5__en.jsonl",
+      "n": 150
+    },
+    "qwen3-4b__w-Q8_0__kv-q8_0__k5__ko": {
+      "src": "C:\\labex\\runs\\main\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k5__ko.jsonl",
+      "src_sha256": "fd0b9f81fbca5fa850c0e0c1b3e8d87a4edde8cc8a6fb353b09c3d23998ad474",
+      "out": "C:\\labex\\runs\\scores\\qwen3-4b\\qwen3-4b__w-Q8_0__kv-q8_0__k5__ko.jsonl",
+      "n": 500
+    }
+  },
+  "created": "2026-10-17T14:06:14"
+}

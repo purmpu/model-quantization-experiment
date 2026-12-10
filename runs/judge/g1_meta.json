@@ -1,0 +1,64 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "claude_code_version": "2.1.296 (Claude Code)",
+  "path": "Claude Code -p, subscription login",
+  "system_prompt_sha256": "2a851ed485e45a1e8c3ca4ab8aec4a07ebf4fad090318e83cffd69d4663d5a8f",
+  "raw_dir": "2a851ed4_121e93ae",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "judgments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "unsupported_claims": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "claim": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "conflict",
+                      "baseless"
+                    ]
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "claim",
+                  "type",
+                  "reason"
+                ]
+              }
+            }
+          },
+          "required": [
+            "id",
+            "unsupported_claims"
+          ]
+        }
+      }
+    },
+    "required": [
+      "judgments"
+    ]
+  },
+  "max_per_call": 15,
+  "seed": 20261012,
+  "n_targets": 33664,
+  "n_unique": 19821,
+  "n_batches": 1866,
+  "script_sha256": "384f58cfe773f9aef6fbf277f00e101a2d3a571705cce5f8c574cf7e8b47b0e2",
+  "created": "2026-10-17T16:14:04"
+}

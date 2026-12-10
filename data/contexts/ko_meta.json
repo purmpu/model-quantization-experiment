@@ -1,0 +1,453 @@
+{
+  "created": "2026-10-15T09:12:22",
+  "items": {
+    "data\\evalset\\items_ko.jsonl": "deb2dfab60b63cb9d691c128b110add7d2315abb6df3defe402969876c2f5937"
+  },
+  "n_items": 500,
+  "type_counts": {
+    "counterfactual": 50,
+    "general": 400,
+    "no_answer": 50
+  },
+  "index": "data\\index\\main",
+  "index_meta": {
+    "created": "2026-10-14T13:22:12",
+    "purpose": "오라클 문맥의 방해 문서 선택용 (답 찾기 아님)",
+    "corpus": {
+      "data\\corpus": "6c2579e08dd63c41edb05985c34511bc0b01ef9f57003b1c1f6f0b19c880e223"
+    },
+    "n_clauses": 1513,
+    "index_text": "clauses.jsonl의 text (개정 주석 제거본, 조 제목 포함). 기관명·규정명은 넣지 않음",
+    "dense": {
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "normalize": true,
+      "max_seq_length": 8192,
+      "dtype": "fp16",
+      "device": "cuda",
+      "batch_size": 4,
+      "max_input_tokens": 2204,
+      "n_truncated": 0,
+      "gpu_peak_mib": 2654
+    },
+    "bm25": {
+      "impl": "rank_bm25.BM25Okapi",
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25,
+      "tokenizer": "kiwipiepy Kiwi() 기본 설정",
+      "keep_tags": [
+        "NNG",
+        "NNP",
+        "NNB",
+        "NR",
+        "SN",
+        "SL",
+        "SH",
+        "XR",
+        "VV",
+        "VA"
+      ],
+      "preprocess": "<br>·표 기호 → 공백, SN 쉼표 제거, SL 소문자"
+    },
+    "fusion": {
+      "method": "RRF",
+      "k": 60,
+      "formula": "sum_r 1/(k + rank_r), rank는 1부터",
+      "source": "Cormack et al., SIGIR 2009"
+    },
+    "packages": {
+      "kiwipiepy": "0.24.0",
+      "kiwipiepy_model": "0.24.0",
+      "rank-bm25": "0.2.2",
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.19.0",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "huggingface_hub": "1.33.0"
+    },
+    "python": "3.11.17",
+    "script_sha256": "53f063bc7fe4b74592a5a1719cf61bc7f367f42b47f0a17b280dd6945c8b0656"
+  },
+  "cf_files": {
+    "data\\counterfactual\\CF_clauses_main.jsonl": "9d2ef9a07186996a21ec2e246b2fe73219c4b248415aa289d15ccc188c137904"
+  },
+  "cf_rules": {},
+  "rules": {
+    "query": "질문 문장",
+    "fusion": "RRF k=60",
+    "topic": "같은 주제만",
+    "same_doc_cap": {
+      "3": 0,
+      "5": 1,
+      "10": 3
+    },
+    "cf_exclusion": "원래 값(숫자+단위) 포함 조항 + 문항별 정규식",
+    "order": "sha256(seed|item_id|k) 시드로 무작위 배열",
+    "seed": 20261012
+  },
+  "stats": {
+    "excluded_by_cf": {
+      "MC-001": 25,
+      "MC-002": 25,
+      "MC-003": 25,
+      "MC-005": 25,
+      "MC-006": 23,
+      "MC-007": 19,
+      "MC-008": 24,
+      "MC-009": 31,
+      "MC-010": 20,
+      "MC-011": 31,
+      "MC-013": 0,
+      "MC-014": 0,
+      "MC-016": 0,
+      "MC-017": 2,
+      "MC-018": 29,
+      "MC-020": 6,
+      "MC-022": 37,
+      "MC-023": 58,
+      "MC-024": 65,
+      "MC-025": 29,
+      "MC-027": 27,
+      "MC-028": 58,
+      "MC-029": 58,
+      "MC-030": 63,
+      "MC-031": 1,
+      "MC-033": 65,
+      "MC-034": 0,
+      "MC-035": 29,
+      "MC-036": 8,
+      "MC-038": 0,
+      "MC-039": 15,
+      "MC-040": 8,
+      "MC-041": 5,
+      "MC-042": 27,
+      "MC-043": 29,
+      "MC-044": 65,
+      "MC-045": 29,
+      "MC-046": 58,
+      "MC-047": 11,
+      "MC-048": 25,
+      "MC-049": 25,
+      "MC-050": 25,
+      "MC-051": 25,
+      "MC-052": 6,
+      "MC-053": 6,
+      "MC-054": 6,
+      "MC-055": 6,
+      "MC-058": 14,
+      "MC-059": 31,
+      "MC-060": 31
+    },
+    "same_doc": {
+      "3": {
+        "0": 500
+      },
+      "5": {
+        "0": 225,
+        "1": 275
+      },
+      "10": {
+        "1": 148,
+        "3": 130,
+        "2": 121,
+        "0": 101
+      }
+    },
+    "gold_position": {
+      "3": {
+        "0": 50,
+        "1": 168,
+        "2": 145,
+        "3": 137
+      },
+      "5": {
+        "0": 50,
+        "1": 93,
+        "2": 87,
+        "3": 88,
+        "4": 93,
+        "5": 89
+      },
+      "10": {
+        "0": 50,
+        "1": 42,
+        "2": 52,
+        "3": 51,
+        "4": 55,
+        "5": 32,
+        "6": 39,
+        "7": 45,
+        "8": 39,
+        "9": 46,
+        "10": 49
+      }
+    },
+    "tokens": {
+      "3": {
+        "qwen3": {
+          "input_max": 4010,
+          "input_median": 1031.5,
+          "docs_max": 3857,
+          "headroom_min": 4182
+        },
+        "exaone": {
+          "input_max": 3151,
+          "input_median": 876.5,
+          "docs_max": 2996,
+          "headroom_min": 5041
+        },
+        "gemma3": {
+          "input_max": 3706,
+          "input_median": 899.5,
+          "docs_max": 3572,
+          "headroom_min": 4486
+        }
+      },
+      "5": {
+        "qwen3": {
+          "input_max": 5704,
+          "input_median": 1668.5,
+          "docs_max": 5551,
+          "headroom_min": 2488
+        },
+        "exaone": {
+          "input_max": 4620,
+          "input_median": 1394.0,
+          "docs_max": 4465,
+          "headroom_min": 3572
+        },
+        "gemma3": {
+          "input_max": 5253,
+          "input_median": 1450.0,
+          "docs_max": 5119,
+          "headroom_min": 2939
+        }
+      },
+      "10": {
+        "qwen3": {
+          "input_max": 7157,
+          "input_median": 3386.0,
+          "docs_max": 6999,
+          "headroom_min": 1035
+        },
+        "exaone": {
+          "input_max": 6350,
+          "input_median": 2824.0,
+          "docs_max": 6190,
+          "headroom_min": 1842
+        },
+        "gemma3": {
+          "input_max": 6795,
+          "input_median": 2967.5,
+          "docs_max": 6657,
+          "headroom_min": 1397
+        }
+      }
+    }
+  },
+  "limit_check": {
+    "ctx_limit": 8192,
+    "max_new_tokens": 1024,
+    "budget": 7168,
+    "passed": true
+  },
+  "cf_review": [
+    {
+      "item_id": "MC-041",
+      "clause_id": "D22-T05",
+      "기관": "우체국시설관리단",
+      "snippet": "| | 4명 |  | 1 | 2 | 1 |  | | 5명 |  | 1 | 3 | 1 |  | | 6명 | 1 | 1 | 3 | 1 |  | | 7명 "
+    }
+  ],
+  "length_rule": "skip-extra",
+  "length_skipped": [
+    {
+      "context_id": "MG-017_k10",
+      "skipped": [
+        {
+          "clause_id": "D18-T01",
+          "chars": 1267,
+          "rrf_rank": 10
+        },
+        {
+          "clause_id": "D19-T01",
+          "chars": 1142,
+          "rrf_rank": 8
+        },
+        {
+          "clause_id": "D16-T01",
+          "chars": 1089,
+          "rrf_rank": 12
+        }
+      ]
+    },
+    {
+      "context_id": "MG-019_k10",
+      "skipped": [
+        {
+          "clause_id": "D12-T02-R01",
+          "chars": 1942,
+          "rrf_rank": 7
+        },
+        {
+          "clause_id": "D19-T01",
+          "chars": 1142,
+          "rrf_rank": 5
+        },
+        {
+          "clause_id": "D20-T01",
+          "chars": 1080,
+          "rrf_rank": 6
+        },
+        {
+          "clause_id": "D17-T01",
+          "chars": 890,
+          "rrf_rank": 11
+        },
+        {
+          "clause_id": "D16-T02-R01",
+          "chars": 2129,
+          "rrf_rank": 14
+        },
+        {
+          "clause_id": "D14-T04-R02",
+          "chars": 811,
+          "rrf_rank": 9
+        },
+        {
+          "clause_id": "D13-T01",
+          "chars": 1171,
+          "rrf_rank": 16
+        },
+        {
+          "clause_id": "D19-T05-R01",
+          "chars": 684,
+          "rrf_rank": 17
+        },
+        {
+          "clause_id": "D15-T02",
+          "chars": 666,
+          "rrf_rank": 8
+        },
+        {
+          "clause_id": "D12-T01",
+          "chars": 722,
+          "rrf_rank": 19
+        }
+      ]
+    },
+    {
+      "context_id": "MG-039_k10",
+      "skipped": [
+        {
+          "clause_id": "D13-T02-R01",
+          "chars": 1711,
+          "rrf_rank": 8
+        },
+        {
+          "clause_id": "D16-T02-R01",
+          "chars": 2129,
+          "rrf_rank": 11
+        },
+        {
+          "clause_id": "D16-T01",
+          "chars": 1089,
+          "rrf_rank": 6
+        },
+        {
+          "clause_id": "D20-T01",
+          "chars": 1080,
+          "rrf_rank": 9
+        },
+        {
+          "clause_id": "D18-T01",
+          "chars": 1267,
+          "rrf_rank": 14
+        },
+        {
+          "clause_id": "D17-T01",
+          "chars": 890,
+          "rrf_rank": 13
+        },
+        {
+          "clause_id": "D14-T04-R03",
+          "chars": 847,
+          "rrf_rank": 16
+        },
+        {
+          "clause_id": "D14-T04-R02",
+          "chars": 811,
+          "rrf_rank": 7
+        }
+      ]
+    },
+    {
+      "context_id": "MG-040_k10",
+      "skipped": [
+        {
+          "clause_id": "D13-T02-R01",
+          "chars": 1711,
+          "rrf_rank": 9
+        },
+        {
+          "clause_id": "D18-T01",
+          "chars": 1267,
+          "rrf_rank": 8
+        },
+        {
+          "clause_id": "D16-T02-R01",
+          "chars": 2129,
+          "rrf_rank": 12
+        }
+      ]
+    },
+    {
+      "context_id": "MG-045_k10",
+      "skipped": [
+        {
+          "clause_id": "D18-T04-R01",
+          "chars": 2375,
+          "rrf_rank": 8
+        },
+        {
+          "clause_id": "D16-T02-R01",
+          "chars": 2129,
+          "rrf_rank": 7
+        },
+        {
+          "clause_id": "D12-T02-R01",
+          "chars": 1942,
+          "rrf_rank": 10
+        }
+      ]
+    },
+    {
+      "context_id": "MG-047_k10",
+      "skipped": [
+        {
+          "clause_id": "D18-T04-R01",
+          "chars": 2375,
+          "rrf_rank": 9
+        }
+      ]
+    }
+  ],
+  "note": "input_tokens = 템플릿 후보 T1~T4를 각 모델 채팅 템플릿에 넣은 입력 토큰 수의 최댓값(input_tokens_by_template에 후보별 값). 템플릿 선택 후 실제 입력은 선택된 후보의 값과 같아야 하며 생성 때 n_in으로 다시 기록. docs_tokens는 문서 블록만의 토큰 수",
+  "tokenizers": {
+    "qwen3": "C:\\labex\\models\\Qwen3-4B",
+    "exaone": "C:\\labex\\models\\EXAONE-3.5-2.4B",
+    "gemma3": "C:\\labex\\models\\gemma-3-4b-it"
+  },
+  "packages": {
+    "kiwipiepy": "0.24.0",
+    "kiwipiepy_model": "0.24.0",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.19.0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6"
+  },
+  "script_sha256": "b32e808112b96061e40dfe0d39934b15f1794d543f78467436117365099901d1",
+  "common_sha256": "d9b7aa4915cf8317fd9a89859601c0054542c2227d51b003b2227e0de7533cb5"
+}

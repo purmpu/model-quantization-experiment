@@ -1,0 +1,62 @@
+{
+  "cond_id": "qwen3-4b__w-BF16__kv-f16__k10__ko",
+  "template_id": "T2",
+  "stage": "pilot/template_select",
+  "llama_cpp_commit": "23b0202a189c44a54625aadcb37a946dd1d6278d",
+  "gguf": "qwen3-4b-BF16.gguf",
+  "gguf_bytes": 8051285344,
+  "command": [
+    "C:\\labex\\llama.cpp\\build\\bin\\Release\\llama-server.exe",
+    "-m",
+    "C:\\labex\\models\\gguf\\qwen3-4b-BF16.gguf",
+    "-c",
+    "8192",
+    "-fa",
+    "on",
+    "-ctk",
+    "f16",
+    "-ctv",
+    "f16",
+    "-np",
+    "1",
+    "-ngl",
+    "23",
+    "--fit",
+    "off",
+    "--seed",
+    "20261012",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8089",
+    "--no-webui"
+  ],
+  "fit_line": "-c 8192 -ngl 23",
+  "n_predict": 1024,
+  "ctx": 8192,
+  "kv": "f16",
+  "temperature": 0.0,
+  "top_k": 1,
+  "seed": 20261012,
+  "cache_prompt": false,
+  "tokenizer": "C:\\labex\\models\\Qwen3-4B",
+  "qwen3_enable_thinking": false,
+  "contexts": {
+    "C:\\labex\\data\\contexts\\pilot_k10.jsonl": "65c96fdecd637606c100b138f1607ba574bae0a4717896a8932891bd355575fc"
+  },
+  "items": {
+    "C:\\labex\\data\\evalset\\pilot30.jsonl": "bd0b6c4b61d053f1cd06c6aa2fefd23892091fd2c152446509db45267bebf897"
+  },
+  "gpu_after_load": {
+    "used_mib": 5944,
+    "total_mib": 8188
+  },
+  "load_sec": 8.5,
+  "packages": {
+    "transformers": "5.19.0",
+    "torch": "2.14.1+cu130"
+  },
+  "python": "3.11.17",
+  "script_sha256": "780dbffcaeb15ceb74518c1c2c42afd284026b13a9ac94debb319dee3569d2f3",
+  "created": "2026-10-14T13:56:10"
+}

@@ -1,0 +1,172 @@
+{
+  "created": "2026-10-14T13:25:39",
+  "items": {
+    "data\\evalset\\pilot30.jsonl": "bd0b6c4b61d053f1cd06c6aa2fefd23892091fd2c152446509db45267bebf897"
+  },
+  "n_items": 30,
+  "type_counts": {
+    "general": 20,
+    "counterfactual": 5,
+    "no_answer": 5
+  },
+  "index": "data\\index\\pilot",
+  "index_meta": {
+    "created": "2026-10-14T13:25:03",
+    "purpose": "오라클 문맥의 방해 문서 선택용 (답 찾기 아님)",
+    "corpus": {
+      "data\\corpus": "6c2579e08dd63c41edb05985c34511bc0b01ef9f57003b1c1f6f0b19c880e223",
+      "data\\corpus_pilot": "b0bd975a8a497b5e0c5f735adf59df3fd58cb0e32d4f00818e4f0abe02dbae0c"
+    },
+    "n_clauses": 1780,
+    "index_text": "clauses.jsonl의 text (개정 주석 제거본, 조 제목 포함). 기관명·규정명은 넣지 않음",
+    "dense": {
+      "model": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "normalize": true,
+      "max_seq_length": 8192,
+      "dtype": "fp16",
+      "device": "cuda",
+      "batch_size": 4,
+      "max_input_tokens": 2204,
+      "n_truncated": 0,
+      "gpu_peak_mib": 2654
+    },
+    "bm25": {
+      "impl": "rank_bm25.BM25Okapi",
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25,
+      "tokenizer": "kiwipiepy Kiwi() 기본 설정",
+      "keep_tags": [
+        "NNG",
+        "NNP",
+        "NNB",
+        "NR",
+        "SN",
+        "SL",
+        "SH",
+        "XR",
+        "VV",
+        "VA"
+      ],
+      "preprocess": "<br>·표 기호 → 공백, SN 쉼표 제거, SL 소문자"
+    },
+    "fusion": {
+      "method": "RRF",
+      "k": 60,
+      "formula": "sum_r 1/(k + rank_r), rank는 1부터",
+      "source": "Cormack et al., SIGIR 2009"
+    },
+    "packages": {
+      "kiwipiepy": "0.24.0",
+      "kiwipiepy_model": "0.24.0",
+      "rank-bm25": "0.2.2",
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.19.0",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "huggingface_hub": "1.33.0"
+    },
+    "python": "3.11.17",
+    "script_sha256": "53f063bc7fe4b74592a5a1719cf61bc7f367f42b47f0a17b280dd6945c8b0656"
+  },
+  "cf_files": {
+    "data\\counterfactual\\CF_clauses_pilot.jsonl": "2ec2b230da0f8e60b9e9136833d4b825f30b7b1d571507fecf2aec2d3834a3bb"
+  },
+  "cf_rules": {
+    "_설명": "08_build_contexts.py --cf-rules. 반사실 문항의 원래 값이 단위 없이 표 칸에만 있는 경우를 잡는 문항별 정규식(결정 ㊲ (가)). 자동 규칙(숫자+단위)에 더해 적용.",
+    "PL-25": [
+      "결\\s*혼[^\\n]*?본\\s*인[^\\n]*?(?<![\\d,.])5(?![\\d,.])"
+    ]
+  },
+  "rules": {
+    "query": "질문 문장",
+    "fusion": "RRF k=60",
+    "topic": "같은 주제만",
+    "same_doc_cap": {
+      "3": 0,
+      "5": 1,
+      "10": 3
+    },
+    "cf_exclusion": "원래 값(숫자+단위) 포함 조항 + 문항별 정규식",
+    "order": "sha256(seed|item_id|k) 시드로 무작위 배열",
+    "seed": 20261012
+  },
+  "stats": {
+    "excluded_by_cf": {
+      "PL-21": 16,
+      "PL-22": 28,
+      "PL-23": 8,
+      "PL-24": 9,
+      "PL-25": 28
+    },
+    "same_doc": {
+      "10": {
+        "0": 5,
+        "1": 4,
+        "2": 6,
+        "3": 15
+      }
+    },
+    "gold_position": {
+      "10": {
+        "0": 5,
+        "1": 3,
+        "2": 1,
+        "3": 4,
+        "5": 3,
+        "6": 1,
+        "7": 4,
+        "8": 2,
+        "9": 2,
+        "10": 5
+      }
+    },
+    "tokens": {
+      "10": {
+        "qwen3": {
+          "input_max": 5744,
+          "input_median": 2916.5,
+          "docs_max": 5579,
+          "headroom_min": 2448
+        },
+        "exaone": {
+          "input_max": 5020,
+          "input_median": 2401.0,
+          "docs_max": 4857,
+          "headroom_min": 3172
+        },
+        "gemma3": {
+          "input_max": 5466,
+          "input_median": 2516.0,
+          "docs_max": 5324,
+          "headroom_min": 2726
+        }
+      }
+    }
+  },
+  "limit_check": {
+    "ctx_limit": 8192,
+    "max_new_tokens": null,
+    "budget": 8192,
+    "passed": true
+  },
+  "cf_review": [],
+  "note": "input_tokens = 템플릿 후보 T1~T4를 각 모델 채팅 템플릿에 넣은 입력 토큰 수의 최댓값(input_tokens_by_template에 후보별 값). 템플릿 선택 후 실제 입력은 선택된 후보의 값과 같아야 하며 생성 때 n_in으로 다시 기록. docs_tokens는 문서 블록만의 토큰 수",
+  "tokenizers": {
+    "qwen3": "C:\\labex\\models\\Qwen3-4B",
+    "exaone": "C:\\labex\\models\\EXAONE-3.5-2.4B",
+    "gemma3": "C:\\labex\\models\\gemma-3-4b-it"
+  },
+  "packages": {
+    "kiwipiepy": "0.24.0",
+    "kiwipiepy_model": "0.24.0",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.19.0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6"
+  },
+  "script_sha256": "6190f82868d4abcb6f2352f2cc6e7ecf98d545510864207939e80c458d988389",
+  "common_sha256": "44b67b0c2e0933d374217c16df689461323953c7441e883e1e92e946cdf27995"
+}

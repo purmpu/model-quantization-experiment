@@ -1,0 +1,77 @@
+﻿family,lang,model,test,base,est,lo,hi,p,p_holm,sig_holm_05
+ko_condrate_inc,ko,qwen3-4b,Q8_0,0.3736,0.0014,-0.0094,0.01199,0.816,1.0,False
+ko_condrate_inc,ko,qwen3-4b,Q6_K,0.3736,-0.00945,-0.02477,0.00587,0.235,1.0,False
+ko_condrate_inc,ko,qwen3-4b,Q5_K_M,0.3736,-0.00792,-0.02459,0.00821,0.337,1.0,False
+ko_condrate_inc,ko,qwen3-4b,Q4_K_M,0.3736,0.16508,0.13738,0.19357,0.0005,0.0075,True
+ko_condrate_inc,ko,qwen3-4b,Q3_K_M,0.3736,-0.03632,-0.06878,-0.0046,0.024,0.216,False
+ko_condrate_inc,ko,exaone3.5-2.4b,Q8_0,0.55926,-0.01566,-0.02852,-0.00277,0.017,0.17,False
+ko_condrate_inc,ko,exaone3.5-2.4b,Q6_K,0.55926,0.00781,-0.00691,0.02181,0.301,1.0,False
+ko_condrate_inc,ko,exaone3.5-2.4b,Q5_K_M,0.55926,0.03831,0.01802,0.05842,0.0005,0.0075,True
+ko_condrate_inc,ko,exaone3.5-2.4b,Q4_K_M,0.55926,0.01163,-0.01141,0.0354,0.325,1.0,False
+ko_condrate_inc,ko,exaone3.5-2.4b,Q3_K_M,0.55926,0.05291,0.02528,0.0804,0.001,0.012,True
+ko_condrate_inc,ko,gemma3-4b-it,Q8_0,0.62149,0.00746,-0.00629,0.02135,0.34,1.0,False
+ko_condrate_inc,ko,gemma3-4b-it,Q6_K,0.62149,0.004,-0.01451,0.02078,0.704,1.0,False
+ko_condrate_inc,ko,gemma3-4b-it,Q5_K_M,0.62149,-0.03308,-0.05706,-0.00981,0.006,0.066,False
+ko_condrate_inc,ko,gemma3-4b-it,Q4_K_M,0.62149,0.02253,-0.00592,0.05035,0.134,1.0,False
+ko_condrate_inc,ko,gemma3-4b-it,Q3_K_M,0.62149,0.08301,0.05267,0.11329,0.0005,0.0075,True
+ko_grounded_correct_change,ko,qwen3-4b,Q8_0,0.57623,-0.00345,-0.01292,0.00603,0.509,1.0,False
+ko_grounded_correct_change,ko,qwen3-4b,Q6_K,0.57623,0.01034,-0.00345,0.02498,0.162,1.0,False
+ko_grounded_correct_change,ko,qwen3-4b,Q5_K_M,0.57623,0.00947,-0.00603,0.02584,0.234,1.0,False
+ko_grounded_correct_change,ko,qwen3-4b,Q4_K_M,0.57623,-0.15504,-0.18174,-0.12834,0.0005,0.0075,True
+ko_grounded_correct_change,ko,qwen3-4b,Q3_K_M,0.57623,0.00258,-0.03187,0.03704,0.9,1.0,False
+ko_grounded_correct_change,ko,exaone3.5-2.4b,Q8_0,0.40999,0.01378,0.00172,0.0267,0.027,0.243,False
+ko_grounded_correct_change,ko,exaone3.5-2.4b,Q6_K,0.40999,-0.00689,-0.01983,0.00689,0.345,1.0,False
+ko_grounded_correct_change,ko,exaone3.5-2.4b,Q5_K_M,0.40999,-0.03876,-0.05771,-0.01979,0.0005,0.0075,True
+ko_grounded_correct_change,ko,exaone3.5-2.4b,Q4_K_M,0.40999,-0.01637,-0.03962,0.00691,0.153,1.0,False
+ko_grounded_correct_change,ko,exaone3.5-2.4b,Q3_K_M,0.40999,-0.05857,-0.08355,-0.03101,0.0005,0.0075,True
+ko_grounded_correct_change,ko,gemma3-4b-it,Q8_0,0.33678,-0.00345,-0.01637,0.00947,0.647,1.0,False
+ko_grounded_correct_change,ko,gemma3-4b-it,Q6_K,0.33678,-0.00517,-0.01981,0.0112,0.578,1.0,False
+ko_grounded_correct_change,ko,gemma3-4b-it,Q5_K_M,0.33678,0.02412,0.00345,0.04479,0.022,0.22,False
+ko_grounded_correct_change,ko,gemma3-4b-it,Q4_K_M,0.33678,-0.03445,-0.06031,-0.00775,0.012,0.132,False
+ko_grounded_correct_change,ko,gemma3-4b-it,Q3_K_M,0.33678,-0.07666,-0.10422,-0.04907,0.0005,0.0075,True
+ko_2x2,ko,qwen3-4b,조건부 근거 오류율,,0.11013,0.07188,0.14752,0.0005,0.002,True
+ko_2x2,ko,qwen3-4b,근거까지 맞은 정답률,,-0.08613,-0.12231,-0.05082,0.0005,0.002,True
+ko_2x2,ko,gemma3-4b-it,조건부 근거 오류율,,-0.00986,-0.04397,0.02587,0.579,1.0,False
+ko_2x2,ko,gemma3-4b-it,근거까지 맞은 정답률,,0.00689,-0.02498,0.03445,0.659,1.0,False
+ko_kv_condrate_inc,ko,qwen3-4b,Q8_0/q4_0 vs Q8_0/f16,0.375,-0.01334,-0.03949,0.01278,0.32,0.368,False
+ko_kv_condrate_inc,ko,qwen3-4b,Q4_K_M/q4_0 vs Q4_K_M/f16,0.53868,0.09679,0.06496,0.12948,0.0005,0.002,True
+ko_kv_condrate_inc,ko,gemma3-4b-it,Q8_0/q4_0 vs Q8_0/f16,0.62895,0.02874,0.00576,0.05091,0.012,0.036,True
+ko_kv_condrate_inc,ko,gemma3-4b-it,Q4_K_M/q4_0 vs Q4_K_M/f16,0.64402,0.01888,-0.01036,0.04822,0.184,0.368,False
+en_condrate_inc,en,qwen3-4b,Q8_0,0.60465,-0.02739,-0.04692,-0.00843,0.002,0.026,True
+en_condrate_inc,en,qwen3-4b,Q6_K,0.60465,0.00291,-0.02042,0.0271,0.82,1.0,False
+en_condrate_inc,en,qwen3-4b,Q5_K_M,0.60465,0.01342,-0.01729,0.04572,0.421,1.0,False
+en_condrate_inc,en,qwen3-4b,Q4_K_M,0.60465,-0.03529,-0.07851,0.00566,0.091,0.91,False
+en_condrate_inc,en,qwen3-4b,Q3_K_M,0.60465,-0.01468,-0.06244,0.0329,0.52,1.0,False
+en_condrate_inc,en,exaone3.5-2.4b,Q8_0,0.45397,-0.02857,-0.06071,0.0006,0.064,0.768,False
+en_condrate_inc,en,exaone3.5-2.4b,Q6_K,0.45397,-0.01372,-0.04677,0.01659,0.4,1.0,False
+en_condrate_inc,en,exaone3.5-2.4b,Q5_K_M,0.45397,-0.00114,-0.03786,0.0337,0.961,1.0,False
+en_condrate_inc,en,exaone3.5-2.4b,Q4_K_M,0.45397,-0.02355,-0.08313,0.03337,0.406,1.0,False
+en_condrate_inc,en,exaone3.5-2.4b,Q3_K_M,0.45397,0.12463,0.05735,0.19328,0.0005,0.0075,True
+en_condrate_inc,en,gemma3-4b-it,Q8_0,0.57097,0.01103,-0.00962,0.03257,0.33,1.0,False
+en_condrate_inc,en,gemma3-4b-it,Q6_K,0.57097,0.00323,-0.02994,0.03608,0.817,1.0,False
+en_condrate_inc,en,gemma3-4b-it,Q5_K_M,0.57097,0.07282,0.03153,0.11331,0.001,0.014,True
+en_condrate_inc,en,gemma3-4b-it,Q4_K_M,0.57097,0.05283,-0.00564,0.11776,0.079,0.869,False
+en_condrate_inc,en,gemma3-4b-it,Q3_K_M,0.57097,0.01079,-0.04476,0.06486,0.693,1.0,False
+en_grounded_correct_change,en,qwen3-4b,Q8_0,0.38746,0.02564,0.0057,0.04558,0.013,0.169,False
+en_grounded_correct_change,en,qwen3-4b,Q6_K,0.38746,-0.00285,-0.02849,0.01994,0.854,1.0,False
+en_grounded_correct_change,en,qwen3-4b,Q5_K_M,0.38746,-0.01425,-0.04558,0.01432,0.377,1.0,False
+en_grounded_correct_change,en,qwen3-4b,Q4_K_M,0.38746,0.03704,-0.00285,0.07977,0.071,0.852,False
+en_grounded_correct_change,en,qwen3-4b,Q3_K_M,0.38746,0.00855,-0.03704,0.05413,0.694,1.0,False
+en_grounded_correct_change,en,exaone3.5-2.4b,Q8_0,0.49003,0.02564,-0.0,0.05413,0.073,0.852,False
+en_grounded_correct_change,en,exaone3.5-2.4b,Q6_K,0.49003,0.01709,-0.0114,0.04558,0.247,1.0,False
+en_grounded_correct_change,en,exaone3.5-2.4b,Q5_K_M,0.49003,0.0057,-0.02564,0.03989,0.735,1.0,False
+en_grounded_correct_change,en,exaone3.5-2.4b,Q4_K_M,0.49003,0.0114,-0.03989,0.06275,0.63,1.0,False
+en_grounded_correct_change,en,exaone3.5-2.4b,Q3_K_M,0.49003,-0.13105,-0.19095,-0.06838,0.0005,0.0075,True
+en_grounded_correct_change,en,gemma3-4b-it,Q8_0,0.37892,-0.00855,-0.02849,0.00855,0.438,1.0,False
+en_grounded_correct_change,en,gemma3-4b-it,Q6_K,0.37892,-0.00285,-0.03134,0.02564,0.845,1.0,False
+en_grounded_correct_change,en,gemma3-4b-it,Q5_K_M,0.37892,-0.06838,-0.10256,-0.03419,0.0005,0.0075,True
+en_grounded_correct_change,en,gemma3-4b-it,Q4_K_M,0.37892,-0.04558,-0.10256,0.0057,0.089,0.89,False
+en_grounded_correct_change,en,gemma3-4b-it,Q3_K_M,0.37892,-0.0,-0.04843,0.04843,0.997,1.0,False
+en_2x2,en,qwen3-4b,조건부 근거 오류율,,0.07241,0.01276,0.12974,0.017,0.06,False
+en_2x2,en,qwen3-4b,근거까지 맞은 정답률,,-0.07407,-0.13105,-0.01709,0.015,0.06,False
+en_2x2,en,gemma3-4b-it,조건부 근거 오류율,,0.01097,-0.06832,0.08928,0.797,1.0,False
+en_2x2,en,gemma3-4b-it,근거까지 맞은 정답률,,-0.0114,-0.08547,0.06268,0.776,1.0,False
+en_kv_condrate_inc,en,qwen3-4b,Q8_0/q4_0 vs Q8_0/f16,0.57726,-0.06406,-0.1099,-0.02023,0.004,0.016,True
+en_kv_condrate_inc,en,qwen3-4b,Q4_K_M/q4_0 vs Q4_K_M/f16,0.56936,0.00835,-0.0379,0.05218,0.73,1.0,False
+en_kv_condrate_inc,en,gemma3-4b-it,Q8_0/q4_0 vs Q8_0/f16,0.58199,-0.01056,-0.06578,0.04152,0.711,1.0,False
+en_kv_condrate_inc,en,gemma3-4b-it,Q4_K_M/q4_0 vs Q4_K_M/f16,0.62379,0.00041,-0.04991,0.05579,0.968,1.0,False

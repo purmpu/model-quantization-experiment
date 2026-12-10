@@ -1,0 +1,103 @@
+{
+  "created": "2026-10-15T10:12:52",
+  "decisions": [
+    "56 번역 병렬셋 120/15/15",
+    "57 T1 영어판·인용 형식·정규화"
+  ],
+  "inputs": {
+    "data\\evalset\\items_ko.jsonl": "deb2dfab60b63cb9d691c128b110add7d2315abb6df3defe402969876c2f5937",
+    "data\\counterfactual\\CF_clauses_main.jsonl": "9d2ef9a07186996a21ec2e246b2fe73219c4b248415aa289d15ccc188c137904",
+    "data\\corpus\\clauses.jsonl": "6c2579e08dd63c41edb05985c34511bc0b01ef9f57003b1c1f6f0b19c880e223",
+    "data\\evalset\\src\\en_clauses_src.txt": "b6419e9e1e9324657a28fee03dbaf0032523b7c8ca05ddc3c39008f6f003738a",
+    "data\\evalset\\src\\en_items_src.tsv": "2ffdb306dfba934c59433e8a641f7a53164f98bf55257d0c9958a7a7bb85bbcb",
+    "data\\evalset\\src\\en_names.json": "e2bebedd38dc524dd2e7739fd00576853e4ee550f7f06ff1d02b1450ce36608b",
+    "data\\contexts\\ko_k3.jsonl": "30d417f8e646488c549b16c3190c4ef2578bab28dab7294a72597fa701d21f41",
+    "data\\contexts\\ko_k5.jsonl": "5d6afab8b9b85da9729eac2e92db326ea6b6785c984fc5967ed43e4dd16a5806",
+    "data\\contexts\\ko_k10.jsonl": "2f45ceffed44fca3ad5914a13dd95d9b8eb2dce9f4ade08afa8ed621fccbe3af"
+  },
+  "n_clauses_en": 710,
+  "n_items": 150,
+  "type_counts": {
+    "counterfactual": 15,
+    "general": 120,
+    "no_answer": 15
+  },
+  "doc_order": "한국어 문맥과 같음(context_id_ko)",
+  "template": "T1 영어판(rag_common.TPL_I_EN)",
+  "limit_check": {
+    "ctx_limit": 8192,
+    "max_new_tokens": 1024,
+    "budget": 7168,
+    "passed": true
+  },
+  "tokens": {
+    "3": {
+      "qwen3": {
+        "input_max": 2694,
+        "input_median": 825,
+        "ratio_en_ko_median": 0.793040293040293
+      },
+      "exaone": {
+        "input_max": 2886,
+        "input_median": 876,
+        "ratio_en_ko_median": 0.9878640776699029
+      },
+      "gemma3": {
+        "input_max": 2718,
+        "input_median": 831,
+        "ratio_en_ko_median": 0.9125780553077609
+      }
+    },
+    "5": {
+      "qwen3": {
+        "input_max": 4147,
+        "input_median": 1295,
+        "ratio_en_ko_median": 0.7945736434108527
+      },
+      "exaone": {
+        "input_max": 4460,
+        "input_median": 1350,
+        "ratio_en_ko_median": 0.9937530033637674
+      },
+      "gemma3": {
+        "input_max": 4234,
+        "input_median": 1299,
+        "ratio_en_ko_median": 0.9157631359466222
+      }
+    },
+    "10": {
+      "qwen3": {
+        "input_max": 5831,
+        "input_median": 2816,
+        "ratio_en_ko_median": 0.7987321711568938
+      },
+      "exaone": {
+        "input_max": 6403,
+        "input_median": 2884,
+        "ratio_en_ko_median": 1.0012845215157353
+      },
+      "gemma3": {
+        "input_max": 6100,
+        "input_median": 2812,
+        "ratio_en_ko_median": 0.9186746987951807
+      }
+    }
+  },
+  "answer_match": "소문자·공백·쉼표 제거, 하이픈 무시 부분 일치(대안 중 하나의 키워드가 모두 있으면 정답) — 채점 스크립트에서 같은 규칙",
+  "translation": {
+    "translator": "claude",
+    "review": "미검수(사용자 수치·조항 번호·정답 키워드 대조 예정)",
+    "names": "기관·규정 영문명은 고정 대응표, 공식 영문명 확인 안 함"
+  },
+  "tokenizers": {
+    "qwen3": "C:\\labex\\models\\Qwen3-4B",
+    "exaone": "C:\\labex\\models\\EXAONE-3.5-2.4B",
+    "gemma3": "C:\\labex\\models\\gemma-3-4b-it"
+  },
+  "packages": {
+    "transformers": "5.19.0",
+    "tokenizers": "0.23.3"
+  },
+  "script_sha256": "21765564c846ec4c909892eafd6512ab4d7bd3e3fcdcca5f63f49b3a2c766c62",
+  "common_sha256": "d9b7aa4915cf8317fd9a89859601c0054542c2227d51b003b2227e0de7533cb5"
+}

@@ -1,0 +1,481 @@
+{"clause_id": "D01-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 직원의 배우자가 출산한 경우 받는 경조사 휴가는 며칠인가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D02-A022", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "국방전직교육원 직원의 재직기간별 연가일수는 최대 며칠인가?", "answer": "25일", "answer_norm": [["25일"]]}
+{"clause_id": "D04-A019-H01-04", "format": "표", "gold_hang": 3, "answer_type": "num", "question": "한국보건의료정보원에서 근속기간이 7년 이상 9년 미만인 직원의 연가일수는 며칠인가?", "answer": "18일", "answer_norm": [["18일"]]}
+{"clause_id": "D04-A019-H05-09", "format": "조항형", "gold_hang": 6, "answer_type": "num", "question": "한국보건의료정보원에서 업무상 질병·부상 이외의 사유로 인한 지참·조퇴·외출은 누계 몇 시간을 연가 1일로 계산하는가?", "answer": "8시간", "answer_norm": [["8시간"]]}
+{"clause_id": "D04-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 직원의 배우자가 출산한 경우(한 번에 한 자녀) 특별휴가는 며칠인가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D06-A019-H01", "format": "표", "gold_hang": 4, "answer_type": "num", "question": "한국통계정보원에서 계속근로 기간이 11년 이상 13년 미만인 직원의 연가 일수는 며칠인가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D06-A019-H05", "format": "조항형", "gold_hang": 8, "answer_type": "num", "question": "한국통계정보원 원장은 직원의 요청이 있을 때 익년에 부여될 총 연가일수의 몇 퍼센트 이내에서 선사용을 허가할 수 있는가?", "answer": "30% 이내", "answer_norm": [["30%"], ["30퍼센트"]]}
+{"clause_id": "D06-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원 직원이 풍해·수해·화재 등 재해를 입었을 때 받는 특별휴가 기간은?", "answer": "5일 이내", "answer_norm": [["5일"]]}
+{"clause_id": "D08-A014b2", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원 임원의 재직기간이 5년 이상 6년 미만일 때 기본 연가일수는 며칠인가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D08-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원 직원의 본인 입양 시 경조사 휴가일수는 며칠인가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D09-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단 직원의 본인 및 배우자의 형제자매가 사망한 경우 휴가일수는 며칠인가?", "answer": "1일", "answer_norm": [["1일"]]}
+{"clause_id": "D10-A034", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "남북교류협력지원협회에서 재직기간 1년 미만 직원의 연차휴가일수는 최고 며칠인가?", "answer": "12일", "answer_norm": [["12일"]]}
+{"clause_id": "D10-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 직원의 배우자가 출산한 경우 경조사 휴가일수는 며칠인가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D11-T01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원 여비지급 구분표에서 제1호에 해당하는 사람은 누구인가?", "answer": "원장", "answer_norm": [["원장"]]}
+{"clause_id": "D11-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원 직원의 국내 출장 일비는 1일당 얼마인가?", "answer": "25,000원", "answer_norm": [["25000"]]}
+{"clause_id": "D12-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "예술경영지원센터에서 대표를 제외한 직원이 광역시로 국내 출장할 때 숙박료 상한액은 얼마인가?", "answer": "80,000원", "answer_norm": [["80000"]]}
+{"clause_id": "D12-T02-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "예술경영지원센터에서 대표를 제외한 직원의 '가'등급 지역 국외 출장 숙박비 상한액은 얼마인가?", "answer": "176달러", "answer_norm": [["176"]]}
+{"clause_id": "D13-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 임원 외 직원이 서울특별시로 출장할 때 숙박료 상한액은 얼마인가?", "answer": "100,000원", "answer_norm": [["100000"]]}
+{"clause_id": "D13-T02-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 임원의 '가'등급 지역 국외 출장 숙박비 상한액은 얼마인가?", "answer": "233달러", "answer_norm": [["233"]]}
+{"clause_id": "D13-T03", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 근무지 외 지역 교육훈련기관에 비합숙으로 입교할 때, 교육시간과 교통시간을 합쳐 왕복 몇 시간 미만이면 일비의 50%를 지급하는가?", "answer": "4시간 미만", "answer_norm": [["4시간"]]}
+{"clause_id": "D13-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 국외여행 심사기준에서는 1일 최소 몇 개 기관 이상 방문하는지 확인하는가?", "answer": "1개 기관 이상", "answer_norm": [["1개"]]}
+{"clause_id": "D14-T03b2", "format": "표", "gold_hang": null, "answer_type": "num", "question": "국토교통과학기술진흥원 직원이 서울특별시 근무지 내 출장을 4시간 이상 할 때 지급되는 여비는 얼마인가?", "answer": "20,000원", "answer_norm": [["20000"]]}
+{"clause_id": "D14-T04-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "국토교통과학기술진흥원의 국외 이전비 기준에서 이사화물은 최대 몇 세제곱미터를 상한으로 하는가?", "answer": "25세제곱미터", "answer_norm": [["25", "세제곱미터"], ["25", "㎥"], ["25", "m3"]]}
+{"clause_id": "D15-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 업무 형편 등 부득이한 사유가 있을 때 국내 출장 숙박비는 상한액의 얼마를 추가로 지급할 수 있는가?", "answer": "상한액의 10분의 3", "answer_norm": [["10분의3"], ["3/10"], ["30%"]]}
+{"clause_id": "D15-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원 부서장이 서울로 국내 출장할 때 숙박료를 정액으로 지급하는 경우 금액은 얼마인가?", "answer": "90,000원", "answer_norm": [["90000"]]}
+{"clause_id": "D15-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원 파견체재비 기준에서 동일 행정구역이 아닌 곳에 1개월 이상 근무할 때 지급하는 월정액은 얼마인가?", "answer": "750,000원", "answer_norm": [["750000"]]}
+{"clause_id": "D16-A009", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "한국보건의료정보원 출장자는 출장을 마친 날의 다음 날부터 며칠(몇 주) 이내에 여비 정산을 신청해야 하는가?", "answer": "2주일 이내", "answer_norm": [["2주"]]}
+{"clause_id": "D16-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원에서 친지 집 등에 숙박해 숙박비를 지출하지 않은 출장자에게 1박당 지급할 수 있는 금액은?", "answer": "20,000원", "answer_norm": [["20000"]]}
+{"clause_id": "D16-T02-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 1호 등급자의 '가'지역 국외 출장 숙박비는 얼마인가?", "answer": "389달러", "answer_norm": [["389"]]}
+{"clause_id": "D16-T03", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 여비지급 등급표에서 2호 등급에 해당하는 임직원은 누구인가?", "answer": "본부장, 부장", "answer_norm": [["본부장", "부장"]]}
+{"clause_id": "D16-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원에서 항공마일리지의 관리기간은 마일리지를 부여받은 날부터 몇 년인가?", "answer": "10년", "answer_norm": [["10년"]]}
+{"clause_id": "D16-T08", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 3호 등급자의 '가'지역 국외장기체재비 정액은 얼마인가?", "answer": "1,800달러", "answer_norm": [["1800"]]}
+{"clause_id": "D17-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 근무지외 국내출장 여비에서 식비 1식 금액은 얼마인가?", "answer": "8,300원", "answer_norm": [["8300"]]}
+{"clause_id": "D17-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 3급 이하 직원의 '가'등급 지역 국외 출장 숙박비는 얼마인가?", "answer": "129달러", "answer_norm": [["129"]]}
+{"clause_id": "D17-T05", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단에서 근무지 내 교육훈련기관에 비합숙으로 입교할 때 등록일·수료일 외의 날에는 일비를 얼마나 지급하는가?", "answer": "일비의 5할", "answer_norm": [["5할"], ["50%"], ["절반"], ["2분의1"]]}
+{"clause_id": "D18-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 조사업무 담당자의 업무상 주차료는 자동차 운임에 포함해 1일 얼마를 한도로 하는가?", "answer": "1만원", "answer_norm": [["1만"], ["10000"]]}
+{"clause_id": "D18-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 유관기관과 업무 협력이 필수인 공동조사 근무지내 출장의 경우 출장비를 몇 퍼센트 지급하는가?", "answer": "150%", "answer_norm": [["150%"], ["150퍼센트"]]}
+{"clause_id": "D18-T03", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원 국내 이전비 기준에서 이사화물은 최대 몇 톤을 상한으로 하는가?", "answer": "7.5톤", "answer_norm": [["7.5톤"]]}
+{"clause_id": "D18-T04-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원 원장의 '가'등급 지역 국외 출장 숙박비 상한액은 얼마인가?", "answer": "282달러", "answer_norm": [["282"]]}
+{"clause_id": "D18-T05", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 원장·임원 외 모든 직원의 '가'등급 지역 국외 숙박비 할인정액은 얼마인가?", "answer": "150달러", "answer_norm": [["150"]]}
+{"clause_id": "D19-T01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회 국내여비 기준에서 세종특별자치시와 제주특별자치도는 어느 지역에 해당하는가?", "answer": "기타지역(그 외 지역)", "answer_norm": [["기타지역"], ["그외"], ["그 외"]]}
+{"clause_id": "D19-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회에서 근무지 내 교육훈련기관에 비합숙으로 입교할 때 등록일·입교일·수료일 외의 날에는 일비를 얼마나 지급하는가?", "answer": "8시간 기준 일비의 1/2", "answer_norm": [["1/2"], ["2분의1"], ["절반"], ["50%"]]}
+{"clause_id": "D19-T03", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회에서 면접시험 참석자에게 지급하는 교통비는 얼마인가?", "answer": "30,000원", "answer_norm": [["30000"]]}
+{"clause_id": "D19-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 근무지내 출장에서 업무용 차량을 이용하면 출장여비를 얼마 감액하는가?", "answer": "10,000원", "answer_norm": [["10000"]]}
+{"clause_id": "D19-T05-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 1급 직원의 '다'등급 지역 국외 출장 식비는 얼마인가?", "answer": "58달러", "answer_norm": [["58"]]}
+{"clause_id": "D19-T06", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 3급 직원의 활동비는 체재비의 몇 퍼센트 이내인가?", "answer": "체재비의 60% 이내", "answer_norm": [["60%"], ["60퍼센트"]]}
+{"clause_id": "D19-T07", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 회담참가비에서 단원은 주당 얼마를 받는가?", "answer": "300달러", "answer_norm": [["300"]]}
+{"clause_id": "D19-T08", "format": "표", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 국외출장심사표에서 출장목적의 필요성을 볼 때 몇 개 기관 이상이 참가하는 행사인지 확인하는가?", "answer": "3개 기관 이상", "answer_norm": [["3개"]]}
+{"clause_id": "D20-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국물류지원단 단위부서 관리자가 광역시로 출장할 때 숙박비 상한액은 얼마인가?", "answer": "80,000원", "answer_norm": [["80000"]]}
+{"clause_id": "D21-T01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원 직종별 직급표에서 일반직의 직급 범위는?", "answer": "3~5급", "answer_norm": [["3~5급"], ["3급", "5급"]]}
+{"clause_id": "D21-T02", "format": "표", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원 4급 비보직자의 직위명은 무엇인가?", "answer": "과장", "answer_norm": [["과장"]]}
+{"clause_id": "D21-T03-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "축산환경관리원 2급 채용 시 관련분야 박사학위 취득 후 필요한 해당 전공분야 근무경력은 몇 년 이상인가?", "answer": "7년 이상", "answer_norm": [["7년"]]}
+{"clause_id": "D21-T03-R02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "축산환경관리원 4급 채용 시 관련분야 학사학위 취득 후 필요한 근무경력은 몇 년 이상인가?", "answer": "4년 이상", "answer_norm": [["4년"]]}
+{"clause_id": "D22-A035", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단 인사평가에서 성과평가의 배점은 몇 점인가?", "answer": "60점", "answer_norm": [["60점"]]}
+{"clause_id": "D22-A038", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단 인사평가에서 1차 평가자와 2차 평가자의 평가권 비중은 각각 몇 퍼센트인가?", "answer": "60%와 40%", "answer_norm": [["60%", "40%"], ["60퍼센트", "40퍼센트"]]}
+{"clause_id": "D22-A049", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단 직원이 4급에서 정기승진하려면 당해 직급에서 최소 몇 년 재직해야 하는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D22-A052", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단 승진후보자 평가요소에서 인사평가의 배분 점수는 몇 점인가?", "answer": "80점", "answer_norm": [["80점"]]}
+{"clause_id": "D22-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 승진심의 반영점수 기준에서 장관 표창은 몇 점인가?", "answer": "0.6점", "answer_norm": [["0.6"]]}
+{"clause_id": "D22-T03-R01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 역량평가 기준에서 부서원의 역할역량 첫 번째 항목(역량1)은 무엇인가?", "answer": "업무열의", "answer_norm": [["업무열의"]]}
+{"clause_id": "D22-T04", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 채용 가점에서 장애인은 서류심사 만점의 몇 퍼센트를 가산받는가?", "answer": "만점의 5%", "answer_norm": [["5%"], ["5퍼센트"]]}
+{"clause_id": "D22-T05", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단 인사평가등급 배분기준에서 직급별 대상인원이 20명일 때 B등급 인원은 몇 명인가?", "answer": "10명", "answer_norm": [["10명"]]}
+{"clause_id": "D23-A020", "format": "표", "gold_hang": 5, "answer_type": "num", "question": "우체국물류지원단에서 승진예정인원이 2명일 때 승진후보자 인원은 몇 배수인가?", "answer": "5배수", "answer_norm": [["5배수"], ["5배"]]}
+{"clause_id": "D23-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "우체국물류지원단 신규자 경력환산에서 기술급 운전직이 우정사업본부 공무원으로 근무한 경력의 환산율은?", "answer": "33.3%", "answer_norm": [["33.3%"]]}
+{"clause_id": "D24-T01-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단 1급 신규 임용 자격 중 공공기관 또는 민관기관에서 필요한 관련 직무분야 실무경력은 몇 년 이상인가?", "answer": "15년 이상", "answer_norm": [["15년"]]}
+{"clause_id": "D24-T01-R02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단 4급 신규 임용 자격 중 공공기관 또는 민간기관의 관련 직무분야 실무경력은 몇 년 이상이어야 하는가?", "answer": "5년 이상", "answer_norm": [["5년"]]}
+{"clause_id": "D25-A014", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원 7급 직원의 정기승진 최저 소요기간은?", "answer": "1년 6월", "answer_norm": [["1년6월"], ["1년6개월"], ["18개월"]]}
+{"clause_id": "D25-A016", "format": "표", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원에서 임용하려는 결원수가 3명~5명일 때 승진후보자 명부순위가 결원 1명당 몇 배수 안에 들어야 하는가?", "answer": "4배수", "answer_norm": [["4배수"], ["4배"]]}
+{"clause_id": "D28-T01-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 행정·전산 1급 채용 시 관련분야 석사학위 취득 후 필요한 실무경력은 몇 년 이상인가?", "answer": "9년 이상", "answer_norm": [["9년"]]}
+{"clause_id": "D28-T01-R02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 행정·전산 4급 채용 시 관련분야 석사학위 취득 후 필요한 실무경력은 몇 년 이상인가?", "answer": "3년 이상", "answer_norm": [["3년"]]}
+{"clause_id": "D28-T01-R03", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 6급 채용 시 고등학교를 졸업한 자는 채용분야에서 몇 년 이상의 실무 경력이 필요한가?", "answer": "4년 이상", "answer_norm": [["4년"]]}
+{"clause_id": "D28-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 행정직·전산직 경력환산에서 주식회사 등 기업체 경력의 환산율은?", "answer": "70%", "answer_norm": [["70%"], ["70퍼센트"]]}
+{"clause_id": "D28-T03-R01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 복종의무 위반의 비위 정도가 심하고 고의가 있는 경우 징계는?", "answer": "파면", "answer_norm": [["파면"]]}
+{"clause_id": "D28-T03-R04", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 「양성평등기본법」에 따른 성희롱의 비위 정도가 약하고 경과실인 경우 징계는?", "answer": "감봉-견책", "answer_norm": [["감봉", "견책"]]}
+{"clause_id": "D28-T03-R07", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 혈중알코올농도 0.08퍼센트 이상 0.2퍼센트 미만으로 처음 음주운전을 한 경우 처리기준은?", "answer": "강등-정직", "answer_norm": [["강등", "정직"]]}
+{"clause_id": "D28-T03-R10", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 2회 음주운전을 한 경우 처리기준은?", "answer": "파면-강등", "answer_norm": [["파면", "강등"]]}
+{"clause_id": "D28-T03-R15", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 음주운전으로 사망사고를 낸 경우 처리기준은?", "answer": "파면-해임", "answer_norm": [["파면", "해임"]]}
+{"clause_id": "D28-T04-R01", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 개인정보보호 위반 징계양정에서 개인정보 유출의 비위 정도가 심하고 경과실이거나 약하고 중과실인 경우 징계는?", "answer": "정직", "answer_norm": [["정직"]]}
+{"clause_id": "D28-T04-R02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원에서 몇 명 이상의 정보주체에 관한 개인정보를 무단 수집·이용·유출한 경우 징계를 가중할 수 있는가?", "answer": "1천명 이상", "answer_norm": [["1천명"], ["1000명"], ["1,000명"]]}
+{"clause_id": "D28-T06-R01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 징계부가금 기준에서 공금 횡령·유용의 비위 정도가 심하고 경과실인 경우 부가금은 횡령·유용액의 몇 배인가?", "answer": "2배", "answer_norm": [["2배"]]}
+{"clause_id": "D28-T06-R02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원에서 벌금·변상금 등과 징계부가금의 합계액은 금품 수수액이나 횡령·유용액의 몇 배를 넘을 수 없는가?", "answer": "5배", "answer_norm": [["5배"]]}
+{"clause_id": "D30-T01", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 선임연구원 임용 시 석사학위 취득자에게 요구되는 관련분야 경력은 몇 년 이상인가?", "answer": "6년 이상", "answer_norm": [["6년"]]}
+{"clause_id": "D30-T02", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 경력환산에서 일반법인체 회사의 동일업무 종사경력 가산율은?", "answer": "50%", "answer_norm": [["50%"], ["50퍼센트"]]}
+{"clause_id": "D30-T03", "format": "표", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원 상담 직군 가급(국제 가급 포함)의 승진소요최저연수는?", "answer": "4년", "answer_norm": [["4년"]]}
+{"clause_id": "D28-T03-R08", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 혈중알코올농도 0.2퍼센트 이상으로 처음 음주운전을 한 경우 처리기준은?", "answer": "해임-정직", "answer_norm": [["해임", "정직"]]}
+{"clause_id": "D28-T03-R11", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 3회 이상 음주운전을 한 경우 처리기준은?", "answer": "파면-해임", "answer_norm": [["파면", "해임"]]}
+{"clause_id": "D28-T03-R13", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 징계양정 기준에서 음주운전으로 면허가 정지·취소된 상태에서 다시 음주운전을 한 경우 처리기준은?", "answer": "파면-강등", "answer_norm": [["파면", "강등"]]}
+{"clause_id": "D16-T05", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 출장에 동반한 직원의 배우자에게는 어떤 여비 기준을 적용하는가?", "answer": "직원의 여비 지급등급 적용", "answer_norm": [["지급등급"]]}
+{"clause_id": "D16-T07", "format": "표", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 자가용 차량유류비 지급기준의 산식은?", "answer": "여행거리(km) × 유가 ÷ 연비", "answer_norm": [["여행거리", "유가", "연비"]]}
+{"clause_id": "D22-T03-R02", "format": "표", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 역량평가 기준에서 경영지원실 인사/총무 업무의 역량1 항목은 무엇인가?", "answer": "인사관리", "answer_norm": [["인사관리"]]}
+{"clause_id": "D01-A014", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단에서 휴가일수가 며칠 이상 계속되면 휴가 일수에 토요일 또는 공휴일을 산입하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D01-A022", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단에서 생후 1년 미만의 유아를 가진 여성 직원이 청구하면 1일 몇 회의 유급 수유 시간을 주어야 하는가?", "answer": "2회", "answer_norm": [["2회"]]}
+{"clause_id": "D01-A027", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단에서 휴직 중 복무상황신고서를 매 반기 말일까지 제출해야 하는 대상은 몇 개월 이상 휴직자인가?", "answer": "2개월", "answer_norm": [["2개월"]]}
+{"clause_id": "D01-A013", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 임직원이 긴급한 경우 휴가 신청 절차를 당일 언제까지 취해야 하는가?", "answer": "정오", "answer_norm": [["정오"]]}
+{"clause_id": "D01-A031", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 직원이 유관기관에 파견근무를 할 때 복무관리는 누구의 지휘·감독을 받는가?", "answer": "파견 받은 기관장", "answer_norm": [["파견받은기관장"]]}
+{"clause_id": "D01-A034", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 직원이 퇴근할 때 담당업무의 서류는 어디에 보관해야 하는가?", "answer": "지정한 서류함", "answer_norm": [["서류함"]]}
+{"clause_id": "D01-A008", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 직원은 연가가 특정한 무엇에 편중되지 않도록 연가계획을 수립해야 하는가?", "answer": "계절", "answer_norm": [["계절"]]}
+{"clause_id": "D02-A017", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 출장 중 일정 변경 사유가 발생하면 그 날로부터 몇 시간 이내에 출장 결재권자의 승인을 받아야 하는가?", "answer": "24시간", "answer_norm": [["24시간"]]}
+{"clause_id": "D02-A023", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 반일 연가 몇 회를 연가 1일로 계산하는가?", "answer": "2회", "answer_norm": [["2회"]]}
+{"clause_id": "D02-A026", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 규정에 정한 연가일수를 초과한 연가는 무엇으로 처리하는가?", "answer": "결근", "answer_norm": [["결근"]]}
+{"clause_id": "D02-A032", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원 여성 직원이 받을 수 있는 여성보건휴가는 매월 며칠인가?", "answer": "1일", "answer_norm": [["1일"]]}
+{"clause_id": "D02-A034", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 배우자 출산을 이유로 부여하는 유급휴가는 며칠인가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D02-A037", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 휴가 일수가 며칠 이상 계속되면 휴무일 또는 휴일을 휴가 일수에 산입하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D02-A042", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 생후 1년 미만 유아를 가진 여성 직원에게 주는 유급 수유 시간은 1회에 몇 분 이상인가?", "answer": "30분", "answer_norm": [["30분"]]}
+{"clause_id": "D02-A065", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원은 갑질예방 및 인권보호 관련 예방교육을 연 몇 회 이상 실시해야 하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D02-A075", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원의 고충 접수 및 처리대장은 몇 년간 보존하는가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D02-A013", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 당직근무자의 휴무는 어느 날에 한하여 보장되는가?", "answer": "근무 시간이 종료되는 날", "answer_norm": [["종료되는날"]]}
+{"clause_id": "D02-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 출장자가 정당한 이유 없이 기일 내에 복귀하지 않으면 무엇으로 취급하는가?", "answer": "무단결근", "answer_norm": [["무단결근"]]}
+{"clause_id": "D02-A054", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 안전과 보건에 관한 기타 사항은 어떤 법률 등 관계법령에 따르는가?", "answer": "산업안전보건법", "answer_norm": [["산업안전보건법"]]}
+{"clause_id": "D03-A011b2", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "가축위생방역지원본부에서 근무시간을 조정하여 근무하게 할 때 1일 몇 근무시간을 준수해야 하는가?", "answer": "8근무시간", "answer_norm": [["8근무시간"], ["8시간"]]}
+{"clause_id": "D03-A025", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "가축위생방역지원본부에서 공가 및 특별휴가기간은 어떤 휴가의 일수에 영향을 미치지 않는가?", "answer": "법정휴가", "answer_norm": [["법정휴가"]]}
+{"clause_id": "D03-A025b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "가축위생방역지원본부에서 근무상황을 전자적으로 관리하기 어려운 부득이한 경우 비치하는 장부는 무엇인가?", "answer": "근무상황부", "answer_norm": [["근무상황부"]]}
+{"clause_id": "D04-A036", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원은 직원 건강진단을 몇 년에 1회 이상 실시해야 하는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D04-A016b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 보상휴가제는 누구와의 서면합의에 따라 시행하는가?", "answer": "근로자대표", "answer_norm": [["근로자대표"]]}
+{"clause_id": "D04-A006", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 직장 내 괴롭힘 발생 시 조치는 근로기준법 몇 조의 규정을 준용하는가?", "answer": "제76조의3", "answer_norm": [["제76조의3"], ["76조의3"]]}
+{"clause_id": "D04-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 무단조퇴나 무단외출을 한 직원의 기본급 일부를 감할 때 따르는 규정은 무엇인가?", "answer": "보수규정", "answer_norm": [["보수규정"]]}
+{"clause_id": "D04-A032", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 당직자의 휴무 대상인 숙직근무자 중 제외되는 사람은 누구인가?", "answer": "재택 숙직자", "answer_norm": [["재택숙직자"]]}
+{"clause_id": "D04-A021", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 당해연도 중에 사용하지 아니한 연가는 어떻게 되는가?", "answer": "소멸", "answer_norm": [["소멸"]]}
+{"clause_id": "D04-A014", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 직원이 조퇴하거나 공무로 외출할 때 시간·용무·행선지를 기입하는 장부는 무엇인가?", "answer": "근무상황기록부", "answer_norm": [["근무상황기록부"]]}
+{"clause_id": "D05-A038", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원은 직원이 개인사정으로 휴가를 청구할 경우 며칠 이내의 무급휴가를 승인할 수 있는가?", "answer": "60일", "answer_norm": [["60일"]]}
+{"clause_id": "D05-A036", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 유급 수유시간을 청구할 수 있는 여성 직원은 생후 몇 년 미만의 아동이 있는 직원인가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D05-A040", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원에서 휴가를 신청하려는 직원이 소속부서장에게 제출하는 별지 제1호서식은 무엇인가?", "answer": "근무관리부", "answer_norm": [["근무관리부"]]}
+{"clause_id": "D05-A009", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원 직원이 고의 또는 무엇으로 진흥원에 손해를 끼친 때에 배상해야 하는가?", "answer": "중대한 과실", "answer_norm": [["중대한과실"]]}
+{"clause_id": "D05-A012", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원 직원의 대외활동 승인·신고 대상 및 처리기준은 무엇으로 정하는가?", "answer": "한국우편사업진흥원 임직원 행동강령", "answer_norm": [["임직원행동강령"], ["행동강령"]]}
+{"clause_id": "D05-A039", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원에서 규정에 따른 휴가는 무엇에 영향을 주지 않는가?", "answer": "근무성적", "answer_norm": [["근무성적"]]}
+{"clause_id": "D05-A018", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원 직원이 외근을 나갈 때 누구의 사전 승인을 받아야 하는가?", "answer": "소속부서장", "answer_norm": [["소속부서장"]]}
+{"clause_id": "D06-A012", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원 직원의 근무시간은 원칙적으로 몇 시에 시업하는가?", "answer": "9시", "answer_norm": [["9시"]]}
+{"clause_id": "D06-A016", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 신고 또는 허가 없이 월간 몇 회 이상 무단으로 결근·조퇴·지참하면 징계대상이 될 수 있는가?", "answer": "3회", "answer_norm": [["3회"]]}
+{"clause_id": "D06-A034", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 국내 출장 복귀 후 출장결과보고서는 며칠 이내에 보고해야 하는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D06-A026", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 휴가일수가 30일 이상 계속되는 경우 외에 휴일 또는 휴무일을 휴가일수에 산입하는 휴가는 무엇인가?", "answer": "경조사휴가", "answer_norm": [["경조사휴가"]]}
+{"clause_id": "D06-A022", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 공가 사유인 건강검진은 국민건강보험법 몇 조에 따른 것인가?", "answer": "제52조", "answer_norm": [["제52조"], ["52조"]]}
+{"clause_id": "D06-A036", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 직원이 전보·승진 등으로 직무를 마칠 때 후임자에게 작성하여 인계하는 문서는 무엇인가?", "answer": "인계서", "answer_norm": [["인계서"]]}
+{"clause_id": "D06-A037", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 직원이 장기출장 또는 휴가로 근무지를 떠날 때 담당업무를 누구에게 인계해야 하는가?", "answer": "소속 상사가 지정하는 자", "answer_norm": [["지정하는자"]]}
+{"clause_id": "D06-A048", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 상근임원의 외부강의·회의 등은 어떤 법 등 관련법령을 준수해야 하는가?", "answer": "청탁금지법", "answer_norm": [["청탁금지법"]]}
+{"clause_id": "D06-A032", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 직원이 업무상 출장할 때 출장명령을 받는 서식은 무엇인가?", "answer": "출장명령서", "answer_norm": [["출장명령서"]]}
+{"clause_id": "D07-A026b3", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국개발연구원에서 생후 1년 미만의 유아를 가진 여직원에게 1일 몇 회 수유시간을 주는가?", "answer": "2회", "answer_norm": [["2회"]]}
+{"clause_id": "D07-A028", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국개발연구원에서 휴가일수가 30일 이상 계속될 때 토요일·공휴일을 산입하는 규정에서 제외되는 휴가는 무엇인가?", "answer": "연차휴가", "answer_norm": [["연차휴가"]]}
+{"clause_id": "D07-A014", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국개발연구원 직원이 개인 사유로 결근하거나 조퇴하려면 언제까지 소속 장에게 사유를 제출해야 하는가?", "answer": "당일 근무개시 전", "answer_norm": [["근무개시전"]]}
+{"clause_id": "D07-A012", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국개발연구원의 위임전결에 관한 사항은 어느 규정에 따르는가?", "answer": "위임전결 규정", "answer_norm": [["위임전결규정"]]}
+{"clause_id": "D08-A005b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 휴일대체로 1주간의 법정근로시간을 초과한 시간은 무엇으로 보상하는가?", "answer": "시간외수당", "answer_norm": [["시간외수당"]]}
+{"clause_id": "D08-A008", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 휴일 출근명령 시 임산부와 함께 근로기준법에 정한 바에 따르는 대상은 몇 세 미만자인가?", "answer": "18세", "answer_norm": [["18세"]]}
+{"clause_id": "D08-A020", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원 임직원이 긴급한 경우 휴가 절차를 당일 언제까지 취해야 하는가?", "answer": "정오", "answer_norm": [["정오"]]}
+{"clause_id": "D08-A028", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원 직원이 퇴직·전보·휴직 등의 명령을 받으면 며칠 이내에 사무를 인계해야 하는가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D08-A021", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 세칙이 정한 휴가일수를 초과한 휴가는 무엇으로 보는가?", "answer": "결근", "answer_norm": [["결근"]]}
+{"clause_id": "D08-A005", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원의 유급휴일은 「업무규정」 몇 조 제1항을 따르는가?", "answer": "제40조", "answer_norm": [["제40조"], ["40조"]]}
+{"clause_id": "D09-A020", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단의 공휴일은 '관공서의 공휴일에 관한 규정' 몇 조를 준용하는가?", "answer": "제2조", "answer_norm": [["제2조"], ["2조"]]}
+{"clause_id": "D09-A030", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단에서 직원 복무 점검 결과는 인사자료 또는 무엇의 지급에 따른 평가자료로 활용할 수 있는가?", "answer": "성과상여금", "answer_norm": [["성과상여금"]]}
+{"clause_id": "D09-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원이 퇴직·휴직되는 경우 누구의 확인 아래 업무인계를 해야 하는가?", "answer": "소속 부서장", "answer_norm": [["소속부서장"]]}
+{"clause_id": "D09-A012", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원이 다른 직무를 겸하려면 누구의 허가를 받아야 하는가?", "answer": "이사장", "answer_norm": [["이사장"]]}
+{"clause_id": "D10-A026", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회 탄력근무 직원의 근무시간은 1일 몇 시간인가?", "answer": "8시간", "answer_norm": [["8시간"]]}
+{"clause_id": "D10-A032", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 시간선택제 근무 직원의 분할 가능한 복리후생제도에 적용하는 원칙은 무엇인가?", "answer": "근로시간 비례원칙", "answer_norm": [["근로시간비례원칙"]]}
+{"clause_id": "D10-A044", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회에서 생후 1년 미만의 아동이 있는 여성 직원에게 주는 유급 수유시간은 1회에 몇 분인가?", "answer": "30분", "answer_norm": [["30분"]]}
+{"clause_id": "D10-A007", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회 직원이 영리업무에 해당하지 않는 다른 직무를 겸직하려면 누구의 사전 허가를 받아야 하는가?", "answer": "회장", "answer_norm": [["회장"]]}
+{"clause_id": "D10-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회 직원이 외출·조퇴로 업무를 수행할 수 없을 때 사유를 기재하는 근무상황부는 어떤 서식에 의한 것인가?", "answer": "별지 제1호 서식", "answer_norm": [["별지제1호"]]}
+{"clause_id": "D11-A020", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "국방전직교육원에서 출장 중 질병으로 현지에서 가족의 간호가 필요할 때 가족여비는 가족 몇 명에 한하여 지급하는가?", "answer": "1명", "answer_norm": [["1명"]]}
+{"clause_id": "D11-A013", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 국내외 자동차운임은 어떻게 지급하는가?", "answer": "실비", "answer_norm": [["실비"]]}
+{"clause_id": "D12-A014", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "예술경영지원센터에서 체재비에 현지 실비액을 적용하는 것은 출장일수가 며칠을 초과할 경우인가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D12-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터에서 교통비가 필요 없고 숙식이 제공되는 교육·연수의 경우 지급하는 여비는 무엇인가?", "answer": "일비", "answer_norm": [["일비"]]}
+{"clause_id": "D12-A011", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터에서 동행출장 시 상급자 등급의 여비를 지급할 때 제외되는 항목은 무엇인가?", "answer": "항공료", "answer_norm": [["항공료"]]}
+{"clause_id": "D12-A016", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터 여비규정에서 정해지지 아니한 사항은 어떤 규정을 준용하는가?", "answer": "공무원여비규정", "answer_norm": [["공무원여비규정"]]}
+{"clause_id": "D13-A023", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 직원이 아닌 사람에게 여비를 지급할 때 준용하는 직급 기준은 일반직 몇 급 이하인가?", "answer": "3급", "answer_norm": [["3급"]]}
+{"clause_id": "D13-A008b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원에서 물품구매 또는 용역 계약 등에 포함된 국외여행을 예외로 허용하는 경우는 계약과 분리하여 무엇을 확보한 경우인가?", "answer": "따로 예산", "answer_norm": [["예산"]]}
+{"clause_id": "D13-A018", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원에서 직원의 경조사에 참석하는 직원에게 여비는 어떤 범위에서 지급할 수 있는가?", "answer": "예산범위", "answer_norm": [["예산범위"]]}
+{"clause_id": "D14-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국토교통과학기술진흥원에서 업무용차량을 이용해 출장 갈 때 지급하지 않는 여비 항목은 무엇인가?", "answer": "운임", "answer_norm": [["운임"]]}
+{"clause_id": "D14-A025", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국토교통과학기술진흥원에서 임직원이 아닌 사람에게 여비를 지급할 때 지급 구분은 별표 몇에 따르는가?", "answer": "별표 6", "answer_norm": [["별표6"]]}
+{"clause_id": "D14-A004", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "국토교통과학기술진흥원 임직원의 직책 및 직급에 따른 여비는 별표 몇에 따라 지급하는가?", "answer": "별표 1", "answer_norm": [["별표1"]]}
+{"clause_id": "D15-A016", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 업무수행을 위한 여행 중 사망한 때 유가족에게 지급하는 여비는 본인 여비해당액의 몇 배인가?", "answer": "3배", "answer_norm": [["3배"]]}
+{"clause_id": "D15-A015", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 여행 중 발병하여 가족의 간호가 필요할 때 가족여비는 가족 몇 인에 한하여 지급하는가?", "answer": "1인", "answer_norm": [["1인"], ["1명"]]}
+{"clause_id": "D15-A018", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 정액 여비로 실비가 부족할 때 원장 승인을 얻어 차액으로 지급하는 여비는 무엇인가?", "answer": "특별여비", "answer_norm": [["특별여비"]]}
+{"clause_id": "D15-A011", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 시내출장여비는 별표 몇에 따라 지급하는가?", "answer": "별표2", "answer_norm": [["별표2"]]}
+{"clause_id": "D15-A008", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 여행일정 및 일수를 변경 또는 연장할 수 없는 사유는 무엇인가?", "answer": "사적인 용무", "answer_norm": [["사적인용무"]]}
+{"clause_id": "D16-A011", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 계산의 특례로 실비를 지급받는 임직원이 사유를 기재하여 제출하는 별지 제2호서식은 무엇인가?", "answer": "여비 정산 신청서", "answer_norm": [["여비정산신청서"]]}
+{"clause_id": "D16-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 직원이 아닌 사람에게 여비를 지급할 때 지급 구분은 별표 몇에 따르는가?", "answer": "별표 5", "answer_norm": [["별표5"]]}
+{"clause_id": "D16-A019", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 교육훈련 출장 여비는 별표 몇의 지급기준을 따르는가?", "answer": "별표 6", "answer_norm": [["별표6"]]}
+{"clause_id": "D16-A014", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원에서 사무인계를 위해 퇴직 또는 휴직한 직원에게 출장을 명한 경우 어떤 직에 상당하는 여비를 지급하는가?", "answer": "전직 또는 본직", "answer_norm": [["전직", "본직"]]}
+{"clause_id": "D18-A002b3", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원 출장자는 여행을 마친 날의 다음 날부터 기산하여 몇 주 이내에 정산을 신청해야 하는가?", "answer": "2주", "answer_norm": [["2주"]]}
+{"clause_id": "D18-A023", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 출장 중 사망한 경우 유족에게 지급할 수 있는 여비는 본직 여비의 몇 배액인가?", "answer": "2배", "answer_norm": [["2배"]]}
+{"clause_id": "D18-A015", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국금융개발원에서 임직원의 경조사에 금융원을 대표하여 참석할 때 여비를 지급하는 발생부서 인원은 몇 명인가?", "answer": "2인", "answer_norm": [["2인"], ["2명"]]}
+{"clause_id": "D18-A002b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 여행 중 운임과 숙박비를 결제할 때 어떤 법에 따른 신용카드를 사용해야 하는가?", "answer": "여신전문금융업법", "answer_norm": [["여신전문금융업법"]]}
+{"clause_id": "D18-A010", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 해외출장에서 귀임한 임직원은 어떤 방식으로 귀임보고를 해야 하는가?", "answer": "서면", "answer_norm": [["서면"]]}
+{"clause_id": "D18-A005", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 같은 날에 여비를 달리해야 하는 사유가 발생하면 어떤 여비를 지급하는가?", "answer": "고액의 여비", "answer_norm": [["고액"]]}
+{"clause_id": "D18-A027", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 국외 여행 시 여행자에게 지급할 수 있는 보험료는 무엇인가?", "answer": "여행자 보험료", "answer_norm": [["여행자보험료"]]}
+{"clause_id": "D18-A024", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원 임직원의 국외여비는 별표 제몇호에 따라 지급하는가?", "answer": "별표 제4호", "answer_norm": [["별표제4호"], ["제4호"]]}
+{"clause_id": "D19-A015", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "남북교류협력지원협회에서 동일지역 장기 체재 시 15일 초과 30일까지는 일비·식비·숙박비 정액의 몇 %를 지급하는가?", "answer": "90%", "answer_norm": [["90%"], ["90퍼센트"]]}
+{"clause_id": "D19-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 1급 이하 직원의 항공임 기준 좌석 등급은 무엇인가?", "answer": "2등석", "answer_norm": [["2등석"]]}
+{"clause_id": "D19-A015b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회의 근무지내 출장여비는 어느 별표에 따르는가?", "answer": "별표4", "answer_norm": [["별표4"]]}
+{"clause_id": "D19-A020", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 회담참가비는 어느 별표에서 정한 범위 내에서 지급하는가?", "answer": "별표7", "answer_norm": [["별표7"]]}
+{"clause_id": "D20-A004", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단에서 지원단 소유 차량으로 여행할 경우 일비는 얼마를 지급하지 않는가?", "answer": "5할", "answer_norm": [["5할"], ["50%"]]}
+{"clause_id": "D20-A009", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국물류지원단 국내여행자는 여행을 완료한 날의 다음날부터 기산하여 며칠 이내에 정산해야 하는가?", "answer": "1주일", "answer_norm": [["1주일"], ["7일"]]}
+{"clause_id": "D20-A011", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단에서 공무원에 대한 여비는 어떤 방식으로 지급하는가?", "answer": "참석자 계좌로 입금", "answer_norm": [["참석자계좌"]]}
+{"clause_id": "D21-A008", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "축산환경관리원은 공개채용시험 공고를 접수 마감일로부터 며칠 이전에 해야 하는가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D21-A068", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "축산환경관리원 징계위원회는 징계심의 의결요구서를 접수한 날부터 며칠 이내에 징계의결을 해야 하는가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D21-A021", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원에서 사망으로 인한 면직은 언제 면직된 것으로 보는가?", "answer": "사망 다음 날", "answer_norm": [["사망다음날"]]}
+{"clause_id": "D21-A004b2", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원의 보직기준은 「국가공무원법」 몇 조를 준용하는가?", "answer": "제32조의5", "answer_norm": [["제32조의5"], ["32조의5"]]}
+{"clause_id": "D21-A046", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원 인사위원회를 소집할 수 없는 긴급한 사항은 어떤 방식으로 의결할 수 있는가?", "answer": "서면심의", "answer_norm": [["서면심의"]]}
+{"clause_id": "D21-A042", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원에서 직원의 인사에 관한 중요사항과 포상에 관한 사항을 심사하기 위해 두는 위원회는 무엇인가?", "answer": "인사위원회", "answer_norm": [["인사위원회"]]}
+{"clause_id": "D21-A075", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원 원장이 직원의 신분을 확인할 수 있도록 제작·발급하는 것은 무엇인가?", "answer": "사원증", "answer_norm": [["사원증"]]}
+{"clause_id": "D22-A036", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "우체국시설관리단의 인사평가는 연 몇 회 실시하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D22-A056", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 승진후보자명부는 언제부터 효력을 갖는가?", "answer": "작성기준일 다음날", "answer_norm": [["작성기준일다음날"]]}
+{"clause_id": "D22-A055", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 승진후보자명부 작성기준일은 승진 인사위원회 개최일 기준으로 언제인가?", "answer": "개최일 직전일자", "answer_norm": [["직전일자"]]}
+{"clause_id": "D22-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단 직원 신규채용 시 가점적용 기준은 별표 제몇호와 같은가?", "answer": "별표 제4호", "answer_norm": [["별표제4호"], ["제4호"]]}
+{"clause_id": "D22-A026", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단에서 임용된 직원에게 [별지 1]에 의해 교부하는 것은 무엇인가?", "answer": "임용장", "answer_norm": [["임용장"]]}
+{"clause_id": "D22-A025", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단에서 면접시험 응시자에게 지급할 수 있는 여비는 무엇인가?", "answer": "면접여비", "answer_norm": [["면접여비"]]}
+{"clause_id": "D23-A019", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단에서 직원의 승진은 일반승진과 무엇으로 구분하는가?", "answer": "특별승진", "answer_norm": [["특별승진"]]}
+{"clause_id": "D23-A029", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단의 인사발령은 서면 또는 무엇으로 하는가?", "answer": "전자문서", "answer_norm": [["전자문서"]]}
+{"clause_id": "D23-A033", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단 인사담당부서장은 인사발령 내용을 어디에 기록하여 관리하는가?", "answer": "인사기록부", "answer_norm": [["인사기록부"]]}
+{"clause_id": "D23-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단에서 임용 구비서류 중 채용신체검사서는 무엇으로 갈음하는가?", "answer": "결과통보서", "answer_norm": [["결과통보서"]]}
+{"clause_id": "D24-A018", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 직원이 몇 개월 이상 휴직할 경우 그 결원을 보충할 수 있는가?", "answer": "6개월", "answer_norm": [["6개월"]]}
+{"clause_id": "D24-A026", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 특별승진 대상은 몇 급 이하 직원인가?", "answer": "2급", "answer_norm": [["2급"]]}
+{"clause_id": "D24-A046", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단 인사위원회는 징계의결요구서를 접수한 날로부터 며칠 이내에 의결해야 하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D24-A048", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 채용비리의 경우 징계 사유 발생일부터 몇 년이 지나면 징계의결 요구를 하지 못하는가?", "answer": "5년", "answer_norm": [["5년"]]}
+{"clause_id": "D24-A049", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 징계처분에 불복하는 자는 징계처분통지서를 수령한 날부터 며칠 이내에 재심을 청구할 수 있는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D24-A041", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원이 질병·부상·재해 등을 입었을 때 어떤 법이 정하는 바에 따르는가?", "answer": "산업재해보상보험법", "answer_norm": [["산업재해보상보험법"]]}
+{"clause_id": "D24-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원의 임용자격 기준은 어느 별표와 같은가?", "answer": "별표 1", "answer_norm": [["별표1"]]}
+{"clause_id": "D24-A040", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단에서 직원의 고충처리 청구를 받아 고충 해소에 노력해야 하는 사람은 누구인가?", "answer": "사무처장", "answer_norm": [["사무처장"]]}
+{"clause_id": "D25-A011", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 임용된 직원이 작성하는 근로계약서 서식은 별지 제1호부터 별지 제몇호까지인가?", "answer": "별지 제5-3호", "answer_norm": [["제5-3호"]]}
+{"clause_id": "D25-A012", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 직원의 승진은 특별승진과 무엇으로 구분하는가?", "answer": "정기승진", "answer_norm": [["정기승진"]]}
+{"clause_id": "D25-A027", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 연봉등급승급 대상자 선정 기준은 어느 세칙에 의하는가?", "answer": "평가세칙", "answer_norm": [["평가세칙"]]}
+{"clause_id": "D25-A024", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 휴직 중인 직원은 신분은 보유하나 무엇에 종사하지 못하는가?", "answer": "직무", "answer_norm": [["직무"]]}
+{"clause_id": "D26-A012", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국통계정보원에서 원장의 이의가 있을 때 인사위원회 의결사항은 몇 회에 한하여 재심의하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D26-A016", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 직원 결격사유 중 비위 면직자 등 취업제한 근거는 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 몇 조인가?", "answer": "제82조", "answer_norm": [["제82조"], ["82조"]]}
+{"clause_id": "D26-A037", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원에서 휴직 기간은 「국가공무원법」 몇 조 각 호의 기간에 따르는가?", "answer": "제72조", "answer_norm": [["제72조"], ["72조"]]}
+{"clause_id": "D27-A054", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 훈장·포장·장관 표창을 받은 직원의 승진임용 제한기간은 얼마로 감할 수 있는가?", "answer": "2분의 1", "answer_norm": [["2분의1"], ["절반"]]}
+{"clause_id": "D27-A058", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 인사기록표는 어떻게 보관해야 하는가?", "answer": "영구 보관", "answer_norm": [["영구"]]}
+{"clause_id": "D27-A015", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 위원회 의결사항을 회장에게 보고할 때 간사가 첨부하는 것은 무엇인가?", "answer": "의사록", "answer_norm": [["의사록"]]}
+{"clause_id": "D27-A050", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회의 징계절차는 어느 예규에 따르는가?", "answer": "직원 징계에 관한 예규", "answer_norm": [["직원징계에관한예규"]]}
+{"clause_id": "D27-A022b6", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 채용비위자의 인적사항을 공개할 수 있는 경우는 어떤 법률 제2조에 따라 가중처벌되는 경우인가?", "answer": "특정범죄 가중처벌 등에 관한 법률", "answer_norm": [["특정범죄가중처벌"]]}
+{"clause_id": "D28-A055", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 직원이 사직하려면 퇴직예정일 얼마 전에 사직원을 제출해야 하는가?", "answer": "1월", "answer_norm": [["1월"], ["1개월"], ["한달"]]}
+{"clause_id": "D28-A011", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국보건의료정보원 원장은 인사위원회 의결에 이의가 있을 때 몇 차에 한하여 재심의를 요구할 수 있는가?", "answer": "1차", "answer_norm": [["1차"], ["1회"]]}
+{"clause_id": "D28-A017", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원의 기간제 근로자 등 채용 근거는 「직제규정」 몇 조 제1항인가?", "answer": "제15조", "answer_norm": [["제15조"], ["15조"]]}
+{"clause_id": "D29-A070", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터에서 동일한 공적에 대하여 금지되는 것은 무엇인가?", "answer": "이중표창", "answer_norm": [["이중"]]}
+{"clause_id": "D29-A022", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터의 직원 채용은 충원 소요인력 발생 시 언제 할 수 있는가?", "answer": "수시", "answer_norm": [["수시"]]}
+{"clause_id": "D29-A035", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터에서 금전·물품의 출납 등 계산에 종사하는 자의 인계를 무엇이라 하는가?", "answer": "특수인계", "answer_norm": [["특수인계"]]}
+{"clause_id": "D29-A004", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "예술경영지원센터에서 직원의 인사에 대한 권한은 누구에게 있는가?", "answer": "센터 대표", "answer_norm": [["대표"]]}
+{"clause_id": "D30-A017", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 파견근로자를 몇 년을 초과하여 계속 사용할 경우 직원으로 채용해야 하는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D30-A040", "format": "서술문", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 휴직사유가 소멸한 제대자는 며칠 이내에 복직원을 제출해야 하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D30-A043", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원의 포상은 매년 어떤 날 또는 그해의 적당한 때 수시로 할 수 있는가?", "answer": "진흥원 창립기념일", "answer_norm": [["창립기념일"]]}
+{"clause_id": "D30-A046", "format": "서술문", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원에서 사업성과와 업무능률이 우수한 부서에 하는 포상은 무엇인가?", "answer": "단체포상", "answer_norm": [["단체포상"]]}
+{"clause_id": "D01-A003", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단의 1주간 근무 시간은 몇 시간인가?", "answer": "40시간", "answer_norm": [["40시간"]]}
+{"clause_id": "D01-A007", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단에서 가산연가를 포함한 총 연가일수의 한도는 며칠인가?", "answer": "25일", "answer_norm": [["25일"]]}
+{"clause_id": "D01-A009", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단에서 질병이나 부상 외의 사유로 인한 지참·조퇴·외출은 누계 몇 시간을 연가 1일로 계산하는가?", "answer": "8시간", "answer_norm": [["8시간"]]}
+{"clause_id": "D01-A012", "format": "조항형", "gold_hang": 11, "answer_type": "num", "question": "우체국시설관리단에서 재해로 피해를 입은 직원이 얻을 수 있는 재해구호휴가는 며칠 이내인가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D01-A015", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단에서 임산부가 원칙적으로 근로하지 못하는 야간 시간대는 오후 몇 시부터인가?", "answer": "오후 10시", "answer_norm": [["오후10시"], ["22시"]]}
+{"clause_id": "D01-A016", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 동결 보존된 배아를 이식하는 체외수정 시술을 받는 여성직원의 난임치료시술휴가는 총 며칠인가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D01-A017-H01-02", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 미숙아를 출산한 경우 출산전후휴가는 며칠인가?", "answer": "100일", "answer_norm": [["100일"]]}
+{"clause_id": "D01-A017-H03-06", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국시설관리단에서 임신기간이 16주 이상 21주 이내인 직원이 유산한 경우 유산한 날부터 며칠까지 휴가를 주는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D01-A017-H07", "format": "조항형", "gold_hang": 7, "answer_type": "num", "question": "우체국시설관리단에서 임신 중 업무 시작·종료 시각 변경을 신청하려면 변경 예정일 며칠 전까지 문서를 제출해야 하는가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D01-A018", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 임신 후 12주 이내 여성 직원이 신청할 수 있는 근로시간 단축은 1일 몇 시간인가?", "answer": "2시간", "answer_norm": [["2시간"]]}
+{"clause_id": "D01-A019", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "우체국시설관리단에서 임신 29주에서 36주까지인 여성직원의 정기건강진단 시간은 얼마마다 1회 허용하는가?", "answer": "2주마다 1회", "answer_norm": [["2주마다"]]}
+{"clause_id": "D01-A021", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단에서 배우자 출산휴가는 배우자가 출산한 날부터 며칠이 지나면 청구할 수 없는가?", "answer": "120일", "answer_norm": [["120일"]]}
+{"clause_id": "D01-A023-H01-04", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단에서 육아기 근로시간 단축을 신청할 수 있는 자녀 연령 기준은 만 몇 세 이하인가?", "answer": "만12세", "answer_norm": [["12세"]]}
+{"clause_id": "D01-A023-H05-08", "format": "조항형", "gold_hang": 7, "answer_type": "num", "question": "우체국시설관리단 직원은 육아기 근로시간 단축을 시작하려는 날의 며칠 전까지 신청 문서를 제출해야 하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D01-A023b1-H01-03", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국시설관리단에서 영유아 사망 등의 통지를 하지 않은 경우 사유 발생일부터 며칠이 되는 날 육아기 근로시간 단축이 끝난 것으로 보는가?", "answer": "37일", "answer_norm": [["37일"]]}
+{"clause_id": "D01-A024-H01", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 돌봄휴직개시예정일 전날까지 계속 근로한 기간이 몇 개월 미만이면 가족돌봄휴직을 허용하지 않을 수 있는가?", "answer": "6개월", "answer_norm": [["6개월"]]}
+{"clause_id": "D01-A024-H04-07", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국시설관리단의 가족돌봄휴직 기간은 연간 최장 며칠인가?", "answer": "90일", "answer_norm": [["90일"]]}
+{"clause_id": "D01-A024b2", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 가족돌봄휴직 신청은 돌봄휴직개시예정일 며칠 전까지 철회할 수 있는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D01-A024b4-H01-02", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 은퇴 준비를 위한 근로시간 단축을 신청할 수 있는 직원은 몇 세 이상인가?", "answer": "55세", "answer_norm": [["55세"]]}
+{"clause_id": "D01-A024b4-H03-07", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국시설관리단에서 가족돌봄 등을 위한 근로시간 단축을 허용할 때 단축 후 근로시간은 주당 몇 시간 이상이어야 하는가?", "answer": "15시간", "answer_norm": [["15시간"]]}
+{"clause_id": "D01-A024b5", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국시설관리단에서 가족돌봄등근로시간단축 기간의 연장은 몇 회로 한정하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D01-A027b2", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단의 휴직실태점검은 인사업무 주무부서의 장이 얼마마다 실시하는가?", "answer": "매 반기별", "answer_norm": [["반기"]]}
+{"clause_id": "D01-A033", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단 직원이 전보·파견 등의 명령을 받은 때에는 며칠 이내에 담당업무를 인계해야 하는가?", "answer": "2일", "answer_norm": [["2일"]]}
+{"clause_id": "D02-A008", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "국방전직교육원에서 산후 1년이 지나지 않은 여성에게 1년에 몇 시간을 초과하는 연장근무를 명할 수 없는가?", "answer": "150시간", "answer_norm": [["150시간"]]}
+{"clause_id": "D02-A012", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원의 당직근무는 당일 퇴근시간 몇 시부터 시작하는가?", "answer": "18:00", "answer_norm": [["18:00"], ["18시"]]}
+{"clause_id": "D02-A024", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원의 연가보상은 개인별 허용 연가일수의 얼마를 초과하지 못하는가?", "answer": "1/10일", "answer_norm": [["1/10"], ["10분의1"]]}
+{"clause_id": "D02-A031", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원에서 임신기간이 22주 이상 27주 이내인 직원이 유산한 경우 유산한 날부터 며칠까지 휴가를 주는가?", "answer": "60일", "answer_norm": [["60일"]]}
+{"clause_id": "D02-A033", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "국방전직교육원 직원이 사용할 수 있는 난임치료 휴가는 연간 며칠인가?", "answer": "6일", "answer_norm": [["6일"]]}
+{"clause_id": "D02-A035", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "국방전직교육원에서 자녀가 2명 이상인 직원의 유급 가족돌봄휴가는 연간 며칠까지인가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D02-A036", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원은 개인사정으로 휴가를 청구한 직원에게 얼마의 범위에서 무급휴가를 허가할 수 있는가?", "answer": "2월", "answer_norm": [["2월"], ["2개월"]]}
+{"clause_id": "D02-A007", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원에서 직원이 동의할 경우 무단외출 누계 몇 시간을 연차유급휴가 1일 사용으로 할 수 있는가?", "answer": "8시간", "answer_norm": [["8시간"]]}
+{"clause_id": "D02-A019", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원의 유급휴일인 근로자의 날은 몇 월 며칠인가?", "answer": "5월 1일", "answer_norm": [["5월1일"]]}
+{"clause_id": "D02-A003-H11-13", "format": "조항형", "gold_hang": 11, "answer_type": "np", "question": "국방전직교육원 직원이 외부 기관으로부터 출강의뢰를 받았을 때 누구의 사전승인을 받아야 하는가?", "answer": "원장", "answer_norm": [["원장"]]}
+{"clause_id": "D02-A014", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "국방전직교육원에서 출장비 지급 등 출장 관련 기타 사항은 어느 규정에 따르는가?", "answer": "여비규정", "answer_norm": [["여비규정"]]}
+{"clause_id": "D02-A038b2", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원에서 육아휴직을 원할 경우 허가해야 하는 자녀 연령 기준은 만 몇 세 이하인가?", "answer": "만 8세", "answer_norm": [["8세"]]}
+{"clause_id": "D02-A038b3", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "국방전직교육원에서 천재지변 등으로 생사가 불명할 때 부여하는 휴직기간은 얼마 이내인가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D02-A038b4", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "국방전직교육원에서 부모 모두 3개월 이상 육아휴직을 사용한 경우 육아휴직 기간은 얼마인가?", "answer": "1년 6개월", "answer_norm": [["1년6개월"]]}
+{"clause_id": "D02-A038b5", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "국방전직교육원에서 가족돌봄휴직을 나누어 사용할 때 1회의 기간은 며칠 이상이어야 하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D02-A038b6", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원에서 휴직 중인 직원의 대체근로자가 근로 중인 경우 휴직 사유가 소멸하면 며칠 이내에 복직신청을 해야 하는가?", "answer": "40일", "answer_norm": [["40일"]]}
+{"clause_id": "D02-A039", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원에서 임신 28주까지인 여성 직원의 정기건강진단 시간은 얼마마다 1회 허용하는가?", "answer": "4주마다 1회", "answer_norm": [["4주마다"]]}
+{"clause_id": "D02-A040", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "국방전직교육원에서 1일 근로시간이 8시간 미만인 임신 직원은 1일 근로시간이 몇 시간이 되도록 단축할 수 있는가?", "answer": "6시간", "answer_norm": [["6시간"]]}
+{"clause_id": "D02-A041", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "국방전직교육원의 육아기 근로시간 단축은 최소 어떤 단위로 분할 사용이 가능한가?", "answer": "1개월", "answer_norm": [["1개월"]]}
+{"clause_id": "D02-A043", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "국방전직교육원에서 합리적 이유가 있는 경우 가족돌봄 등을 위한 근로시간 단축 기간을 추가로 몇 년의 범위에서 연장할 수 있는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D02-A044", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "국방전직교육원에서 인계인수서는 인계사유 발생일로부터 며칠 이내에 작성해야 하는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D02-A046", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "국방전직교육원에서 파견 직원의 복무관리는 누가 행하는가?", "answer": "파견 받은 부서의 장", "answer_norm": [["파견받은부서의장"]]}
+{"clause_id": "D02-A052", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원에서 사무직 직원의 건강진단은 얼마마다 1회 실시하는가?", "answer": "매 2년", "answer_norm": [["2년"]]}
+{"clause_id": "D02-A055", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원에서 업무상 질병 및 상해를 당한 직원이 며칠 이내의 치료를 요하는 경우 근로기준법에 따라 재해보상을 하는가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D02-A061", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국방전직교육원의 직장 내 괴롭힘 예방교육은 몇 시간으로 하는가?", "answer": "1시간", "answer_norm": [["1시간"]]}
+{"clause_id": "D02-A072", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "국방전직교육원에서 성고충·갑질 관련 사항의 고충처리위원회는 총 몇 인 이상으로 구성하는가?", "answer": "4인", "answer_norm": [["4인"], ["4명"]]}
+{"clause_id": "D03-A010", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "가축위생방역지원본부 직원이 영리업무에 해당하지 않는 다른 직무를 겸직하려면 누구의 사전허가를 받아야 하는가?", "answer": "본부장", "answer_norm": [["본부장"]]}
+{"clause_id": "D03-A011", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "가축위생방역지원본부에서 시간외근무 및 휴일근무 시 저녁시간은 몇 시부터 몇 시까지인가?", "answer": "18시부터 19시까지", "answer_norm": [["18시", "19시"]]}
+{"clause_id": "D03-A011b4", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "가축위생방역지원본부에서 육아기 단축근로에 가산할 수 있는 기간은 최대 몇 년을 초과할 수 없는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D03-A011b6", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "가축위생방역지원본부에서 가족돌봄 등을 위한 근로시간 단축 시 단축 후 근로시간은 주 몇 시간 이내인가?", "answer": "30시간", "answer_norm": [["30시간"]]}
+{"clause_id": "D03-A012", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "가축위생방역지원본부에서 산후 1년이 지나지 않은 여성의 연장근로는 1주일에 몇 시간을 초과할 수 없는가?", "answer": "6시간", "answer_norm": [["6시간"]]}
+{"clause_id": "D03-A012b2", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "가축위생방역지원본부에서 18세 이상 여성직원을 오후 10시부터 6시까지 근로시키려면 무엇을 받아야 하는가?", "answer": "그 직원의 동의", "answer_norm": [["동의"]]}
+{"clause_id": "D03-A015", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "가축위생방역지원본부에서 사무인계 또는 잔무처리상 필요한 경우 직원을 며칠을 한도로 계속 근무하게 할 수 있는가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D03-A016b2", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "가축위생방역지원본부 공무직 직원의 출장은 원칙적으로 어떤 방식으로 하는가?", "answer": "2인1조", "answer_norm": [["2인1조"]]}
+{"clause_id": "D03-A019-H01-07", "format": "조항형", "gold_hang": 6, "answer_type": "num", "question": "가축위생방역지원본부에서 휴가보상비를 지급할 수 있는 휴가대상일수는 며칠을 초과할 수 없는가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D03-A019-H08-10", "format": "조항형", "gold_hang": 9, "answer_type": "num", "question": "가축위생방역지원본부에서 임원에게 지급하는 최초 유급휴가는 며칠인가?", "answer": "11일", "answer_norm": [["11일"]]}
+{"clause_id": "D03-A019-H11", "format": "조항형", "gold_hang": 11, "answer_type": "num", "question": "가축위생방역지원본부에서 다음 해 휴가일수에 1일을 더하는 요건 중 당해연도 휴가일수는 며칠 미만이어야 하는가?", "answer": "25일", "answer_norm": [["25일"]]}
+{"clause_id": "D03-A020b2-H01-P01", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "가축위생방역지원본부에서 배우자가 한 번에 둘 이상의 자녀를 출산한 경우 특별휴가는 며칠인가?", "answer": "25일", "answer_norm": [["25일"]]}
+{"clause_id": "D03-A020b2-H01-P02", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "가축위생방역지원본부에서 가축전염병 방역활동자에게 주는 특별휴가는 며칠 이내인가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D03-A020b2-H01-P03", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "가축위생방역지원본부에서 재직기간이 20년 이상인 직원의 장기재직휴가는 며칠인가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D03-A023", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "가축위생방역지원본부에서 미사용 휴가일수를 이월·저축하여 사용하는 것을 무엇이라 하는가?", "answer": "연차저축", "answer_norm": [["연차저축"]]}
+{"clause_id": "D04-A003", "format": "조항형", "gold_hang": 8, "answer_type": "num", "question": "한국보건의료정보원에서 법인 예산으로 6개월 이상 1년 미만 위탁 교육을 받은 직원은 수학 후 몇 년을 복무해야 하는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D04-A004", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "한국보건의료정보원 원장이 비영리 목적의 업무를 겸하려면 누구의 허가를 받아야 하는가?", "answer": "보건복지부장관", "answer_norm": [["보건복지부장관"]]}
+{"clause_id": "D04-A009", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국보건의료정보원에서 정상 출근할 수 없는 직원이 언제까지 신고하지 않으면 무단결근으로 보는가?", "answer": "정오", "answer_norm": [["정오"]]}
+{"clause_id": "D04-A009b2", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "한국보건의료정보원의 업무인계·인수서는 총 몇 부를 작성하는가?", "answer": "3부", "answer_norm": [["3부"]]}
+{"clause_id": "D04-A010", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국보건의료정보원에서 생후 1년 미만 유아를 가진 여성 직원에게 주는 유급 수유시간은 1일 몇 시간 이상인가?", "answer": "1시간", "answer_norm": [["1시간"]]}
+{"clause_id": "D04-A011", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국보건의료정보원의 임신기 근로시간 단축 A형 근무시간은 몇 시부터 몇 시까지인가?", "answer": "10:00 ~ 17:00", "answer_norm": [["10:00", "17:00"]]}
+{"clause_id": "D04-A012", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "한국보건의료정보원에서 육아휴직 미사용 기간이 있는 경우 육아기 근로시간 단축은 최대 몇 년까지 사용 가능한가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D04-A019b2", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국보건의료정보원 직원은 사용하지 않은 연차휴가를 최대 며칠까지 저축할 수 있는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D04-A020", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국보건의료정보원의 오전 반일휴가는 몇 시까지인가?", "answer": "14시", "answer_norm": [["14시"]]}
+{"clause_id": "D04-A025-H01-06", "format": "조항형", "gold_hang": 5, "answer_type": "num", "question": "한국보건의료정보원에서 장관 이상의 표창을 받은 직원에게 허가할 수 있는 포상휴가는 며칠 이내인가?", "answer": "6일", "answer_norm": [["6일"]]}
+{"clause_id": "D04-A025-H07-09", "format": "조항형", "gold_hang": 8, "answer_type": "num", "question": "한국보건의료정보원에서 긴급하게 가족을 돌보아야 하는 직원은 연간 며칠의 범위에서 가족돌봄휴가를 얻을 수 있는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D04-A026", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "한국보건의료정보원에서 여성 근로자가 청구하면 주는 생리휴가는 월 며칠인가?", "answer": "월 1일", "answer_norm": [["1일"]]}
+{"clause_id": "D04-A027-H01-03", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국보건의료정보원에서 셋째 자녀 출산부터 줄 수 있는 보호휴가는 며칠인가?", "answer": "120일", "answer_norm": [["120일"]]}
+{"clause_id": "D04-A031", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국보건의료정보원에서 경비근무자가 있는 경우 할 수 있는 당직근무 형태는 무엇인가?", "answer": "재택당직근무", "answer_norm": [["재택당직"]]}
+{"clause_id": "D04-A016", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국보건의료정보원의 시간외근무 또는 휴일근무는 1주일에 몇 시간을 초과할 수 없는가?", "answer": "12시간", "answer_norm": [["12시간"]]}
+{"clause_id": "D05-A017", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국우편사업진흥원 직원의 휴게시간은 몇 시부터 몇 시까지인가?", "answer": "낮 12시부터 오후 1시까지", "answer_norm": [["12시", "1시"]]}
+{"clause_id": "D05-A019", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국우편사업진흥원 출장 직원이 복귀 시 출장복명을 하는 서식은 무엇인가?", "answer": "별지 제3호서식", "answer_norm": [["제3호"]]}
+{"clause_id": "D05-A022", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국우편사업진흥원에서 육아기 근무시간 단축 후 근무시간은 주당 몇 시간을 넘어서는 안 되는가?", "answer": "35시간", "answer_norm": [["35시간"]]}
+{"clause_id": "D05-A023", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국우편사업진흥원에서 직원의 동의를 얻어 명할 수 있는 시간외 근무의 한도는 1주간 몇 시간인가?", "answer": "12시간", "answer_norm": [["12시간"]]}
+{"clause_id": "D05-A027", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "한국우편사업진흥원에서 15일의 유급휴가를 받으려면 1년간 몇 퍼센트 이상 출근해야 하는가?", "answer": "80퍼센트", "answer_norm": [["80퍼센트"], ["80%"]]}
+{"clause_id": "D05-A028", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국우편사업진흥원의 연차유급휴가 계산기간은 언제부터 언제까지인가?", "answer": "매년 1월 1일부터 12월 31일까지", "answer_norm": [["1월1일", "12월31일"]]}
+{"clause_id": "D05-A029", "format": "조항형", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원에서 연차 사용촉진을 위해 미사용 휴가 일수를 알려주는 기준 시점은 연차사용 만료기간이 끝나기 몇 개월 전인가?", "answer": "6개월", "answer_norm": [["6개월"]]}
+{"clause_id": "D05-A029b2", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "한국우편사업진흥원에서 이월·저축한 연차유급휴가는 다음연도부터 몇 년 이내에 사용하지 않으면 소멸하는가?", "answer": "10년", "answer_norm": [["10년"]]}
+{"clause_id": "D05-A032", "format": "조항형", "gold_hang": null, "answer_type": "num", "question": "한국우편사업진흥원의 난임치료휴가 중 유급인 최초 일수는 며칠인가?", "answer": "4일", "answer_norm": [["4일"]]}
+{"clause_id": "D05-A033", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "한국우편사업진흥원에서 출산전후휴가를 나누어 사용할 수 있는 사유 중 청구 당시 연령 기준은 만 몇 세 이상인가?", "answer": "만 40세", "answer_norm": [["40세"]]}
+{"clause_id": "D05-A034b2", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국우편사업진흥원에서 배우자의 유산 또는 사산을 이유로 청구하는 휴가는 며칠의 범위에서 주는가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D05-A044", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "한국우편사업진흥원은 일반건강진단을 매년 몇 회 실시하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D05-A034", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "한국우편사업진흥원에서 유산·사산 휴가 중 유급으로 하는 기간은 최초 며칠인가?", "answer": "60일", "answer_norm": [["60일"]]}
+{"clause_id": "D06-A009", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국통계정보원 직원의 기본 근무시간은 1일 몇 시간인가?", "answer": "8시간", "answer_norm": [["8시간"]]}
+{"clause_id": "D06-A011", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국통계정보원에서 1일 2시간 근로시간 단축을 신청할 수 있는 시기는 임신 후 12주 이내 또는 몇 주 이후인가?", "answer": "36주", "answer_norm": [["36주"]]}
+{"clause_id": "D06-A020", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "한국통계정보원에서 지참·조퇴·외출 누계 4시간은 연가 며칠로 계산하는가?", "answer": "0.5일", "answer_norm": [["0.5일"]]}
+{"clause_id": "D06-A021", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국통계정보원에서 업무상 부상 또는 질병으로 직무를 수행할 수 없는 직원의 병가는 연간 몇 개월 이내인가?", "answer": "6개월", "answer_norm": [["6개월"]]}
+{"clause_id": "D06-A024", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국통계정보원의 보상휴가는 원칙적으로 언제 사용하는가?", "answer": "발생월 다음월", "answer_norm": [["다음월"]]}
+{"clause_id": "D06-A038", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "한국통계정보원의 사무인계서는 몇 부를 작성하는가?", "answer": "3부", "answer_norm": [["3부"]]}
+{"clause_id": "D06-A047", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국통계정보원 상근임원의 연차휴가는 재직기간과 관계없이 연 며칠인가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D06-A017", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국통계정보원에서 토요일은 어떤 날로 하는가?", "answer": "무급휴무일", "answer_norm": [["무급휴무일"]]}
+{"clause_id": "D07-A009b2", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국개발연구원 직원은 겸직이 적절하지 않다는 통보를 받은 날부터 몇 개월 이내에 겸한 직을 휴직 또는 사직해야 하는가?", "answer": "1개월", "answer_norm": [["1개월"]]}
+{"clause_id": "D07-A011b3", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국개발연구원의 직장 내 괴롭힘 예방교육은 1년에 1회, 몇 시간 이상 실시할 수 있는가?", "answer": "1시간", "answer_norm": [["1시간"]]}
+{"clause_id": "D07-A013", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국개발연구원에서 여성 및 임산부와 18세 미만 직원의 야간·휴일·시간외근로는 근로기준법 몇 조에 따르는가?", "answer": "제70조 및 제71조", "answer_norm": [["제70조", "제71조"]]}
+{"clause_id": "D07-A019", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "한국개발연구원의 유급휴일인 연구원 창립기념일은 언제인가?", "answer": "3월 11일", "answer_norm": [["3월11일"]]}
+{"clause_id": "D07-A021b3", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국개발연구원에서 다음해로 이월·저축할 수 있는 연차휴가 일수는 며칠을 초과하지 못하는가?", "answer": "12일", "answer_norm": [["12일"]]}
+{"clause_id": "D07-A021b2-H03", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국개발연구원에서 근로기간 1년 미만 직원의 연차 사용촉진은 최초 1년의 근로기간이 끝나기 몇 개월 전을 기준으로 하는가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D07-A021b4", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국개발연구원 직원은 연차휴가일수가 부족할 때 최대 며칠의 한도 내에서 다음 해 연차휴가를 미리 사용할 수 있는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D07-A022", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국개발연구원에서 연차휴가 일수가 며칠을 초과하는 경우 연 2회 이상으로 나누어 허가할 수 있는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D07-A023", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국개발연구원에서 연차휴가일수를 산정할 때 사실상 직무에 종사한 기간 중 며칠 이상을 1개월로 하는가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D07-A026b2-H05-09", "format": "조항형", "gold_hang": 5, "answer_type": "num", "question": "한국개발연구원에서 임신기간 15주 이내에 유산한 여직원에게 유산한 날로부터 며칠까지 유급보호휴가를 주는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D07-A026b2-H01-04", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국개발연구원에서 한 번에 둘 이상의 자녀를 임신한 경우 출산전후휴가 중 유급인 최초 기간은 며칠인가?", "answer": "75일", "answer_norm": [["75일"]]}
+{"clause_id": "D07-A027", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "한국개발연구원에서 난임치료 시술을 받는 남성직원의 유급 휴가는 정자 채취일 포함 총 며칠인가?", "answer": "2일", "answer_norm": [["2일"]]}
+{"clause_id": "D07-A026b4", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국개발연구원 직원은 연간 며칠의 범위에서 가족돌봄휴가를 받을 수 있는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D08-A014b3", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원 임직원은 남은 연가 중 매년 며칠 이내의 범위에서 저축할 수 있는가?", "answer": "4일", "answer_norm": [["4일"], ["32시간"]]}
+{"clause_id": "D08-A015b2", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원에서 10일 이상 연속된 연가 사용이 보장되려면 몇 개월 이전에 신청해야 하는가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D08-A016", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "우체국금융개발원에서 연가 또는 병가의 누계시간은 어떤 단위로 계산한 후 잔여시간을 계산하지 않는가?", "answer": "반일단위", "answer_norm": [["반일"]]}
+{"clause_id": "D08-A018", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국금융개발원에서 헌혈에 참가하는 경우 허용하는 공가는 몇 시간인가?", "answer": "4시간", "answer_norm": [["4시간"]]}
+{"clause_id": "D08-A019-H04-06", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국금융개발원에서 유산 또는 사산일자가 2026년 9월 18일부터인 경우 배우자 유산·사산휴가는 며칠 이내인가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D08-A019-H07-09", "format": "조항형", "gold_hang": 8, "answer_type": "num", "question": "우체국금융개발원에서 배우자 출산전후휴가는 배우자 출산예정일 며칠 전부터 사용할 수 있는가?", "answer": "50일", "answer_norm": [["50일"]]}
+{"clause_id": "D08-A019-H13", "format": "조항형", "gold_hang": 13, "answer_type": "num", "question": "우체국금융개발원에서 2026년 11월 27일부터 난임치료휴가 중 유급인 최초 일수는 며칠인가?", "answer": "4일", "answer_norm": [["4일"]]}
+{"clause_id": "D08-A019-H18", "format": "조항형", "gold_hang": 18, "answer_type": "num", "question": "우체국금융개발원에서 근속기간이 10년 이상 20년 미만인 직원의 장기재직휴가는 며칠인가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D09-A003", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원은 취임할 때 누구 앞에서 선서해야 하는가?", "answer": "이사장", "answer_norm": [["이사장"]]}
+{"clause_id": "D09-A016", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "일제강제동원피해자지원재단 출장 직원의 여비에 관하여는 어떤 규정을 준용하는가?", "answer": "공무원여비규정", "answer_norm": [["공무원여비규정"]]}
+{"clause_id": "D09-A018", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "일제강제동원피해자지원재단 직원의 1일 근무시간은 몇 시까지인가?", "answer": "오후 6시", "answer_norm": [["오후6시"], ["18시"]]}
+{"clause_id": "D09-A022", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 연가 총 일수가 며칠을 초과할 때 그 초과일수에 대해 통상임금을 지급하고 유급휴가를 주지 않을 수 있는가?", "answer": "20일", "answer_norm": [["20일"]]}
+{"clause_id": "D09-A026-H01-07", "format": "조항형", "gold_hang": 5, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 5세 이하 자녀가 있는 직원은 몇 개월의 범위에서 육아시간을 받을 수 있는가?", "answer": "24개월", "answer_norm": [["24개월"]]}
+{"clause_id": "D09-A026-H08-10", "format": "조항형", "gold_hang": 8, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 난임치료 시술을 받는 직원은 시술 당일에 며칠의 휴가를 받을 수 있는가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D09-A031", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "일제강제동원피해자지원재단 직원은 휴직·직위해제 등이 있을 때 며칠 이내에 사무 인계서를 작성하여 인계해야 하는가?", "answer": "5일", "answer_norm": [["5일"]]}
+{"clause_id": "D10-A012", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "남북교류협력지원협회에서 육아기 근로시간 단축을 나누어 사용할 때 1회의 기간은 몇 개월 이상이어야 하는가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D10-A013", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "남북교류협력지원협회에서 시간선택제 전환을 신청할 수 있는 직원은 재직기간이 몇 년 이상이어야 하는가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D10-A014", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "남북교류협력지원협회에서 육아기 근로시간 단축 중인 직원이 명시적으로 청구하면 주 몇 시간 이내에서 연장근로를 시킬 수 있는가?", "answer": "12시간", "answer_norm": [["12시간"]]}
+{"clause_id": "D10-A016", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회의 유급 휴일인 창립기념일은 언제인가?", "answer": "5월 18일", "answer_norm": [["5월18일"]]}
+{"clause_id": "D10-A017", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "남북교류협력지원협회에서 초과근무시간은 휴무일 1일 최대 몇 시간을 초과할 수 없는가?", "answer": "4시간", "answer_norm": [["4시간"]]}
+{"clause_id": "D10-A019", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "남북교류협력지원협회의 유연근무제는 원칙적으로 어떤 단위로 실시하는가?", "answer": "1개월 단위", "answer_norm": [["1개월"]]}
+{"clause_id": "D10-A022", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "남북교류협력지원협회에서 유연근무의 변경은 월 몇 회로 제한하는가?", "answer": "월 1회", "answer_norm": [["1회"]]}
+{"clause_id": "D10-A025", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회 탄력근무제의 시간단위 중 가장 이른 출근 유형은 몇 시부터 몇 시까지인가?", "answer": "08:00～17:00", "answer_norm": [["08:00", "17:00"]]}
+{"clause_id": "D10-A028", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "남북교류협력지원협회에서 시간선택제 근무 직원이 근무유형을 변경하려면 변경 희망일로부터 며칠 전까지 신청서를 제출해야 하는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D10-A036", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "남북교류협력지원협회에서 연차휴가 사용촉진을 위해 미사용 휴가일수를 알려주는 기한은 언제 이내인가?", "answer": "7월 10일", "answer_norm": [["7월10일"]]}
+{"clause_id": "D10-A039-H01-05", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "남북교류협력지원협회에서 생후 1년 미만의 유아를 가진 여자직원은 1일 몇 시간의 육아시간을 얻을 수 있는가?", "answer": "1시간", "answer_norm": [["1시간"]]}
+{"clause_id": "D10-A039-H09-11", "format": "조항형", "gold_hang": 9, "answer_type": "num", "question": "남북교류협력지원협회에서 남성직원의 배우자가 유산하거나 사산한 경우 주는 휴가는 며칠인가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D10-A042", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "남북교류협력지원협회는 성희롱과 폭행예방을 위한 교육을 매년 몇 회 이상 실시하는가?", "answer": "1회", "answer_norm": [["1회"]]}
+{"clause_id": "D11-A005", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "국방전직교육원 국내 출장자는 출장을 마친 날의 다음 달 며칠 이내에 운임과 숙박비 정산을 신청해야 하는가?", "answer": "3일", "answer_norm": [["3일"]]}
+{"clause_id": "D11-A010", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원에서 국내 출장 시 숙박비 상한액을 초과한 경우 상한액의 얼마를 넘지 않는 범위에서 추가 지급할 수 있는가?", "answer": "10분의 3", "answer_norm": [["10분의3"]]}
+{"clause_id": "D11-A011", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국방전직교육원에서 근무지 내 출장시간이 4시간 이상인 직원에게 지급하는 여비는 얼마인가?", "answer": "2만원", "answer_norm": [["2만원"]]}
+{"clause_id": "D11-A016", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "국방전직교육원 직원이 항공권을 확보할 때 우선적으로 사용해야 하는 마일리지는 무엇인가?", "answer": "공적 항공마일리지", "answer_norm": [["공적항공마일리지"]]}
+{"clause_id": "D12-A007", "format": "조항형", "gold_hang": 5, "answer_type": "np", "question": "예술경영지원센터 출장자는 출장종료일 다음 날부터 기산하여 며칠 이내에 정산을 신청해야 하는가?", "answer": "10 근무일", "answer_norm": [["10근무일"]]}
+{"clause_id": "D12-A008", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "예술경영지원센터에서 출장 중 여비 외의 예산으로 식사한 경우 식비를 전액 또는 얼마 감액하는가?", "answer": "3분의 1", "answer_norm": [["3분의1"]]}
+{"clause_id": "D12-A009", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "예술경영지원센터에서 출장 중 사망한 경우 유족에게 전직 신분에 상당하는 여비의 얼마를 지급하는가?", "answer": "배액", "answer_norm": [["배액"], ["2배"]]}
+{"clause_id": "D12-A012", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "예술경영지원센터에서 관내출장에 해당하는 여행거리 기준은 몇 킬로미터 미만인가?", "answer": "12킬로미터", "answer_norm": [["12킬로미터"], ["12km"]]}
+{"clause_id": "D13-A007", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국우편사업진흥원에서 국외여행자는 여행을 마친 날의 다음 날부터 기산하여 몇 주일 이내에 정산해야 하는가?", "answer": "8주일", "answer_norm": [["8주일"], ["8주"]]}
+{"clause_id": "D13-A008", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "한국우편사업진흥원 원장이 국외여행을 가려면 누구에게 보고해야 하는가?", "answer": "우정사업본부장", "answer_norm": [["우정사업본부장"]]}
+{"clause_id": "D13-A016", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국우편사업진흥원에서 1일 이내 4시간 이상 근무지 내 출장을 2회 이상 간 경우 여비 합산액의 한도는 얼마인가?", "answer": "2만원", "answer_norm": [["2만원"]]}
+{"clause_id": "D13-A019", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국우편사업진흥원에서 심사위원회 심사 대상인 진흥원 주관 단체 국외여행은 몇 명 이상인가?", "answer": "10명", "answer_norm": [["10명"]]}
+{"clause_id": "D13-A020", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국우편사업진흥원 국외여행 심사위원회는 위원장을 포함하여 최대 몇 명의 위원으로 구성하는가?", "answer": "7명", "answer_norm": [["7명"]]}
+{"clause_id": "D13-A021", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국우편사업진흥원 국외여행 심사위원회의 심사는 어떤 찬성으로 의결하는가?", "answer": "재적위원 과반수", "answer_norm": [["재적위원과반수"]]}
+{"clause_id": "D13-A005", "format": "조항형", "gold_hang": 6, "answer_type": "np", "question": "한국우편사업진흥원에서 여비 일부를 감액 지급할 때 금액은 어떻게 처리하는가?", "answer": "원단위 이하 절사", "answer_norm": [["원단위이하"]]}
+{"clause_id": "D14-A007", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국토교통과학기술진흥원 국내 출장자는 출장을 마친 날의 다음 날부터 기산하여 몇 주일 이내에 정산을 신청해야 하는가?", "answer": "2주일", "answer_norm": [["2주일"], ["2주"]]}
+{"clause_id": "D14-A018", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "국토교통과학기술진흥원에서 같은 곳에 30일을 초과하여 체재한 경우 초과일수의 일비는 정액의 얼마를 빼고 지급하는가?", "answer": "10분의 2", "answer_norm": [["10분의2"]]}
+{"clause_id": "D14-A020", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국토교통과학기술진흥원에서 국외이전비는 이전한 날의 다음 날부터 몇 개월 이내에 신청해야 하는가?", "answer": "1개월", "answer_norm": [["1개월"]]}
+{"clause_id": "D14-A021", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국토교통과학기술진흥원에서 국외 가족여비를 지급하지 않는 자녀의 연령 기준은 몇 세 이상인가?", "answer": "26세", "answer_norm": [["26세"]]}
+{"clause_id": "D14-A023", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "국토교통과학기술진흥원에서 외국 근무 중 사망한 임직원의 유족 1명에게 지급하는 여비는 며칠의 범위에서 산정하는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D14-A013", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "국토교통과학기술진흥원에서 출장으로 적립한 항공마일리지의 관리 및 활용 방법은 어떤 지침을 따르는가?", "answer": "공무 항공마일리지 관리 지침", "answer_norm": [["공무항공마일리지관리지침"]]}
+{"clause_id": "D15-A009", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "한국통계정보원에서 시내 지역으로 보는 여행거리 기준은 편도 몇 킬로미터 미만인가?", "answer": "12킬로미터", "answer_norm": [["12킬로미터"], ["12km"]]}
+{"clause_id": "D15-A010", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "한국통계정보원에서 국내 여행을 완료한 자는 다음날부터 기산하여 얼마 이내에 운임과 숙박비 정산을 신청해야 하는가?", "answer": "1주일", "answer_norm": [["1주일"], ["7일"]]}
+{"clause_id": "D15-A012", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국통계정보원에서 파견체재비 지급 대상은 동일지역에 몇 개월 이상 장기체재하는 직원인가?", "answer": "1개월", "answer_norm": [["1개월"]]}
+{"clause_id": "D15-A013", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "한국통계정보원 국외여비의 직위별 지급기준은 어느 별표와 같은가?", "answer": "별표4", "answer_norm": [["별표4"]]}
+{"clause_id": "D16-A008", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "한국보건의료정보원에서 항공기를 이용해 출장을 다녀온 출장자는 출장 후 며칠 이내에 항공이용확인서를 제출해야 하는가?", "answer": "14일", "answer_norm": [["14일"]]}
+{"clause_id": "D16-A016", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "한국보건의료정보원에서 출장 중 사고로 호송이 필요한 경우 본인과 동일한 등급의 여비를 지급할 수 있는 인원은 몇 명인가?", "answer": "2명", "answer_norm": [["2명"]]}
+{"clause_id": "D16-A022", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "한국보건의료정보원에서 공용차량을 이용하여 근무지 내 출장을 하는 직원에게는 얼마를 감액하여 지급하는가?", "answer": "1만원", "answer_norm": [["1만원"], ["10000원"]]}
+{"clause_id": "D16-A025", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "한국보건의료정보원에서 체재비를 별표 8에 따라 월 단위로 지급하는 장기체재 기준은 몇 개월 이상인가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D16-A026", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "한국보건의료정보원에서 준비금을 지급받으려는 직원은 출장을 마친 날의 다음 날부터 얼마 이내에 정산 신청서를 제출해야 하는가?", "answer": "2주일", "answer_norm": [["2주일"], ["2주"]]}
+{"clause_id": "D18-A013", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국금융개발원에서 부임 명령을 받은 날로부터 몇 년 이내에 정당한 사유 없이 거주지를 이전하지 않으면 이전비를 지급하지 않는가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D18-A017", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "우체국금융개발원에서 근무지내 출장 여부를 판단하는 여행거리는 어떤 거리를 기준으로 하는가?", "answer": "왕복거리", "answer_norm": [["왕복거리"]]}
+{"clause_id": "D18-A019", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국금융개발원에서 숙박을 요하지 않는 1일 출장의 식비는 정액의 얼마를 지급하는가?", "answer": "1/2", "answer_norm": [["1/2"], ["절반"]]}
+{"clause_id": "D18-A020", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국금융개발원에서 다른 예산항목으로 식사한 경우 공제할 식사횟수는 1일당 몇 식을 기준으로 하는가?", "answer": "3식", "answer_norm": [["3식"]]}
+{"clause_id": "D18-A022", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "우체국금융개발원에서 동일지에서 60일을 초과하여 장기 체재한 경우 초과일수의 일비는 정액의 몇 %를 감하는가?", "answer": "30%", "answer_norm": [["30%"]]}
+{"clause_id": "D18-A025", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "우체국금융개발원에서 정부대표로 국제회의에 참여하는 경우 항공운임은 어떤 좌석 등급으로 적용할 수 있는가?", "answer": "2등석", "answer_norm": [["2등석"]]}
+{"clause_id": "D19-A006", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "남북교류협력지원협회에서 여비를 정산해야 하는 경우 귀임 후 얼마 이내에 정산해야 하는가?", "answer": "1주일", "answer_norm": [["1주일"], ["7일"]]}
+{"clause_id": "D19-A009", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "남북교류협력지원협회에서 임·직원이 출장 중 사망하였을 때 유족에게 지급할 수 있는 여비는 최대 얼마인가?", "answer": "지급하여야 할 여비의 2배액", "answer_norm": [["2배"]]}
+{"clause_id": "D19-A010", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "남북교류협력지원협회에서 출장 결과보고서는 출장종료일 익일부터 며칠 이내에 제출해야 하는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D19-A008", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "남북교류협력지원협회에서 국외출장 시 현지차량을 임차하여 사용하는 경우 일비를 얼마 감하여 지급하는가?", "answer": "반액", "answer_norm": [["반액"], ["절반"]]}
+{"clause_id": "D20-A005", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국물류지원단에서 근무지내 출장여행시간이 4시간 미만인 자에게 지급하는 여비는 얼마인가?", "answer": "1만원", "answer_norm": [["1만원"]]}
+{"clause_id": "D20-A008", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "우체국물류지원단의 시내 출장여비는 당월분을 언제까지 일괄 지급하는가?", "answer": "익월 5일 이내", "answer_norm": [["5일"]]}
+{"clause_id": "D20-A003", "format": "조항형", "gold_hang": 3, "answer_type": "np", "question": "우체국물류지원단에서 숙식이 제공되는 입소교육 출장의 경우 입소일과 퇴소일에 식비의 얼마를 지급하는가?", "answer": "3분의 1", "answer_norm": [["3분의1"]]}
+{"clause_id": "D21-A007", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "축산환경관리원에서 통상보다 짧게 근무하는 자를 임용할 때 근무시간은 최대 몇 시간 이하인가?", "answer": "30시간", "answer_norm": [["30시간"]]}
+{"clause_id": "D21-A011", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "축산환경관리원 결격사유 중 직무 관련 「형법」 제355조 등의 죄로 받은 벌금형 기준액은 얼마 이상인가?", "answer": "300만원", "answer_norm": [["300만원"]]}
+{"clause_id": "D21-A013", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "축산환경관리원의 일반승진은 원칙적으로 연 몇 회 실시하는가?", "answer": "연 1회", "answer_norm": [["1회"]]}
+{"clause_id": "D21-A014", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 4급에서 3급으로 승진하려면 4급으로 몇 년 이상 근무해야 하는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D21-A016", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "축산환경관리원에서 감봉 처분의 집행이 완료된 직원의 승진 제한 기간은 몇 개월인가?", "answer": "12개월", "answer_norm": [["12개월"]]}
+{"clause_id": "D21-A031", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "축산환경관리원의 파견기간은 원칙적으로 몇 년 이내인가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D21-A033", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "축산환경관리원 직원이 퇴직할 경우 최근 2년 내 이수한 며칠을 초과하는 외부위탁 교육훈련 경비를 배상해야 하는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D21-A043", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "축산환경관리원 인사위원회의 위원장은 누가 되는가?", "answer": "총괄본부장", "answer_norm": [["총괄본부장"]]}
+{"clause_id": "D21-A045", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "축산환경관리원 인사위원회의 회의는 재적위원 얼마 이상의 출석으로 의결하는가?", "answer": "3분의 2 이상", "answer_norm": [["3분의2"]]}
+{"clause_id": "D21-A050", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 명예퇴직 대상이 되려면 몇 년 이상 근속해야 하는가?", "answer": "20년", "answer_norm": [["20년"]]}
+{"clause_id": "D21-A055", "format": "조항형", "gold_hang": null, "answer_type": "num", "question": "축산환경관리원에서 휴직을 하려는 자는 휴직기간 시작일로부터 며칠 전까지 휴직원을 제출해야 하는가?", "answer": "30일", "answer_norm": [["30일"]]}
+{"clause_id": "D21-A058", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 공석이 없을 경우 보직대기를 명할 수 있는 기간은 몇 개월 내인가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D21-A061", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 감봉 기간은 최대 몇 개월 이하인가?", "answer": "6개월", "answer_norm": [["6개월"]]}
+{"clause_id": "D21-A062", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "축산환경관리원 징계위원회는 위원장 1명을 포함하여 최소 몇 명 이상의 위원으로 구성하는가?", "answer": "4명", "answer_norm": [["4명"]]}
+{"clause_id": "D21-A064b2", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "축산환경관리원에서 금품 취득 등의 경우 부과하는 징계부가금은 취득한 금액의 몇 배 내인가?", "answer": "5배", "answer_norm": [["5배"]]}
+{"clause_id": "D21-A066", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "축산환경관리원에서 법원이 징계처분을 취소한 경우 판결이 확정된 날부터 몇 개월 이내에 다시 징계의결을 요구할 수 있는가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D21-A070", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 직원의 재심 청구가 있으면 원장은 며칠 이내에 징계위원회에 재심을 요청해야 하는가?", "answer": "7일", "answer_norm": [["7일"]]}
+{"clause_id": "D21-A072", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "축산환경관리원에서 정직 처분의 징계기록은 집행이 종료된 날부터 몇 년이 경과하면 말소하는가?", "answer": "5년", "answer_norm": [["5년"]]}
+{"clause_id": "D21-A073", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "축산환경관리원에서 채용비위로 징계를 받은 직원은 징계처분일로부터 몇 년 동안 감사 및 인사업무를 담당할 수 없는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D22-A003", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단에서 병역·육아휴직 대체인력 채용 시 인사위원회 의결을 거치지 않는 기간 기준은 몇 년인가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D22-A005b2-H01-06", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국시설관리단에서 퇴직 후 몇 년이 경과하지 않은 자는 채용 외부위원이 될 수 없는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D22-A013b3", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단의 채용검증위원회는 최소 몇 인 이상으로 구성하는가?", "answer": "3인", "answer_norm": [["3인"], ["3명"]]}
+{"clause_id": "D22-A014", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국시설관리단에서 서류심사 평가위원회를 구성할 때 외부위원은 최소 몇 명 이상 참여시켜야 하는가?", "answer": "1명", "answer_norm": [["1명"]]}
+{"clause_id": "D22-A018", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단 신입직원 채용 서류심사는 채용예정인원의 몇 배수 이내에서 선발하는가?", "answer": "50배수", "answer_norm": [["50배수"], ["50배"]]}
+{"clause_id": "D22-A018b3", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단에서 친인척 채용인원 공개 시 친인척의 범위에 포함되는 혈족은 몇 촌 이내인가?", "answer": "4촌", "answer_norm": [["4촌"]]}
+{"clause_id": "D22-A027", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단에서 직원을 신규 채용할 때 두는 수습기간은 몇 개월인가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D22-A029", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단의 채용요구부서는 다음연도 기간제 근로자 채용계획을 매 회계연도 언제까지 수립해야 하는가?", "answer": "10월말", "answer_norm": [["10월말"]]}
+{"clause_id": "D22-A045", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국시설관리단 인사위원회 위원장은 이의신청서를 접수한 날로부터 며칠 이내에 인사위원회를 개최해야 하는가?", "answer": "15일", "answer_norm": [["15일"]]}
+{"clause_id": "D22-A051", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단에서 2급 이하 직원 승진 시 승진임용예정인원의 몇 배수를 선정하는가?", "answer": "3배수", "answer_norm": [["3배수"], ["3배"]]}
+{"clause_id": "D22-A024", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단에서 전형단계별 평가점수표 등 채용관련 인사자료는 얼마 동안 보존해야 하는가?", "answer": "영구", "answer_norm": [["영구"]]}
+{"clause_id": "D22-A053", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "우체국시설관리단에서 견책 처분의 집행이 종료된 자의 승진 제한 기간은 얼마인가?", "answer": "6월", "answer_norm": [["6월"], ["6개월"]]}
+{"clause_id": "D22-A059", "format": "조항형", "gold_hang": 5, "answer_type": "num", "question": "우체국시설관리단에서 채용비위로 정직 이상의 징계를 받은 직원은 몇 년 동안 감사 및 인사업무를 담당할 수 없는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D22-A060", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국시설관리단에서 출산전후휴가 중 별도의 의사표시가 없으면 휴가 종료 다음날부터 몇 년간 자동으로 육아휴직을 신청·승인한 것으로 보는가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D22-A060b2", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국시설관리단 직원은 육아휴직을 몇 회에 한정하여 나누어 사용할 수 있는가?", "answer": "3회", "answer_norm": [["3회"]]}
+{"clause_id": "D23-A008", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국물류지원단 인사위원회는 위원장을 포함하여 최대 몇 인 이내로 구성하는가?", "answer": "5인", "answer_norm": [["5인"], ["5명"]]}
+{"clause_id": "D23-A010", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "우체국물류지원단 인사위원회 의결이 가부동수인 경우 어떻게 처리하는가?", "answer": "부결된 것으로 한다", "answer_norm": [["부결"]]}
+{"clause_id": "D23-A014", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국물류지원단에서 5급·기술급(선임) 이상 정규직으로 채용할 경우 수습기간은 몇 개월인가?", "answer": "1개월", "answer_norm": [["1개월"]]}
+{"clause_id": "D23-A023", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국물류지원단에서 전문직위 대상직무 직원(실장 이상 보직자 제외)은 근무기간이 몇 년 이내이면 전보를 제한하는가?", "answer": "4년", "answer_norm": [["4년"]]}
+{"clause_id": "D23-A023b2-H01-05", "format": "조항형", "gold_hang": 4, "answer_type": "num", "question": "우체국물류지원단에서 현 소속부서 근무기간이 몇 년 미만인 자는 연고지 전보 신청을 접수하지 않을 수 있는가?", "answer": "1년", "answer_norm": [["1년"]]}
+{"clause_id": "D23-A035", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국물류지원단에서 견책 처분의 기록은 집행이 끝난 날부터 몇 년이 지나면 말소하는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D23-A025-H01-07", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국물류지원단에서 초임호봉 획정 시 반영되지 않은 경력 자료를 임용 후 몇 년 이내에 제출하면 호봉을 재획정하는가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D24-A012", "format": "조항형", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 공익법인법에 따라 이사 취임승인이 취소된 후 몇 년이 지나지 않은 자는 임용하지 못하는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D24-A023", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 4급 승진을 위해 승진 전 직급에서 재직해야 하는 기간은 몇 년 이상인가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D24-A025", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "일제강제동원피해자지원재단에서 승진제한기간이 끝난 날로부터 1년 이내에 발생한 비위는 해당 징계보다 몇 단계 위의 징계로 의결할 수 있는가?", "answer": "1단계", "answer_norm": [["1단계"]]}
+{"clause_id": "D24-A028", "format": "조항형", "gold_hang": 1, "answer_type": "np", "question": "일제강제동원피해자지원재단은 매년 언제를 기준으로 직원의 근무성적을 평정하는가?", "answer": "6월 말일과 12월 말일", "answer_norm": [["6월", "12월"]]}
+{"clause_id": "D24-A035", "format": "조항형", "gold_hang": null, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 공무상 질병 또는 부상으로 인한 휴직기간은 몇 년 이내인가?", "answer": "3년", "answer_norm": [["3년"]]}
+{"clause_id": "D24-A037", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "일제강제동원피해자지원재단에서 근무성적 불량으로 직위해제된 자에게 대기를 명하는 기간은 몇 개월의 범위인가?", "answer": "3개월", "answer_norm": [["3개월"]]}
+{"clause_id": "D24-A044", "format": "조항형", "gold_hang": null, "answer_type": "np", "question": "일제강제동원피해자지원재단에서 파면 및 해임 시 퇴직금은 얼마를 감하는가?", "answer": "1/2", "answer_norm": [["1/2"], ["절반"]]}
+{"clause_id": "D24-A053", "format": "조항형", "gold_hang": 5, "answer_type": "np", "question": "일제강제동원피해자지원재단 인사위원회의 위원장은 누가 되는가?", "answer": "사무처장", "answer_norm": [["사무처장"]]}
+{"clause_id": "D25-A004-H01-02", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원 인사위원회는 위원장을 포함하여 최대 몇 인 이하로 구성하는가?", "answer": "9인", "answer_norm": [["9인"], ["9명"]]}
+{"clause_id": "D25-A005b2", "format": "조항형", "gold_hang": 2, "answer_type": "num", "question": "우체국금융개발원의 특별인사위원회는 위원장을 포함하여 최소 몇 인 이상으로 구성할 수 있는가?", "answer": "3인", "answer_norm": [["3인"], ["3명"]]}
+{"clause_id": "D25-A008b5-H04", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "우체국금융개발원 비정규직 채용 사전심사위원회는 전체 위원의 몇 % 이상을 외부위원으로 구성해야 하는가?", "answer": "40%", "answer_norm": [["40%"]]}
+{"clause_id": "D25-A011b2", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국금융개발원에서 신입직원 수습기간 평가표는 수습기간 종료 며칠 전까지 제출해야 하는가?", "answer": "10일", "answer_norm": [["10일"]]}
+{"clause_id": "D25-A013", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "우체국금융개발원의 정기승진은 매년 몇 월에 실시하는가?", "answer": "1월과 7월", "answer_norm": [["1월", "7월"]]}
+{"clause_id": "D25-A015-H03-05", "format": "조항형", "gold_hang": 3, "answer_type": "num", "question": "우체국금융개발원의 특별승진심사위원회는 위원장을 포함하여 몇 명으로 구성하는가?", "answer": "5명", "answer_norm": [["5명"]]}
+{"clause_id": "D25-A017-H04", "format": "조항형", "gold_hang": 4, "answer_type": "np", "question": "우체국금융개발원에서 징계처분을 받은 자가 훈장 등을 받은 경우 승진·승급 제한기간을 얼마 단축할 수 있는가?", "answer": "2분의 1", "answer_norm": [["2분의1"], ["절반"]]}
+{"clause_id": "D25-A020-H01-02", "format": "조항형", "gold_hang": 2, "answer_type": "np", "question": "우체국금융개발원에서 5년 이상 동일직무를 수행한 비보직자의 전보는 매년 언제를 원칙으로 하는가?", "answer": "8월 1일", "answer_norm": [["8월1일"]]}
+{"clause_id": "D25-A020b4", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원에서 임금피크제 대상 정년퇴직자는 1년 단위로 최대 몇 년간 재고용할 수 있는가?", "answer": "2년", "answer_norm": [["2년"]]}
+{"clause_id": "D25-A021-H03-06", "format": "조항형", "gold_hang": 6, "answer_type": "num", "question": "우체국금융개발원에서 제21조제2항제8호에 따른 휴직은 몇 년 이상 재직한 직원을 대상으로 하는가?", "answer": "5년", "answer_norm": [["5년"]]}
+{"clause_id": "D25-A022-H01", "format": "조항형", "gold_hang": 1, "answer_type": "num", "question": "우체국금융개발원에서 부모가 모두 육아휴직을 3개월 이상 사용한 경우 추가로 사용할 수 있는 육아휴직은 몇 개월 이내인가?", "answer": "6개월", "answer_norm": [["6개월"]]}

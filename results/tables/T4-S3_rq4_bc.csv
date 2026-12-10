@@ -1,0 +1,69 @@
+﻿family,model,test,n_items,est,lo,hi,p,p_holm,sig_holm_05
+H4b_ko_acc_drop,qwen3-4b,KV q4_0: Δ(k10)−Δ(k3),387,0.02326,-0.0155,0.0646,0.265,1.0,False
+H4b_ko_acc_drop,qwen3-4b,weight Q4_K_M: Δ(k10)−Δ(k3),387,-0.00258,-0.03618,0.03101,0.939,1.0,False
+H4b_ko_acc_drop,qwen3-4b,slope KV − slope weight,387,0.02584,-0.0155,0.06977,0.283,1.0,False
+H4b_ko_acc_drop,gemma3-4b-it,KV q4_0: Δ(k10)−Δ(k3),387,-0.00258,-0.04651,0.04134,0.936,1.0,False
+H4b_ko_acc_drop,gemma3-4b-it,weight Q4_K_M: Δ(k10)−Δ(k3),387,0.08269,0.03876,0.1292,0.001,0.006,True
+H4b_ko_acc_drop,gemma3-4b-it,slope KV − slope weight,387,-0.08527,-0.13953,-0.03101,0.001,0.006,True
+H4b_ko_acc_drop_ref,qwen3-4b,KV Δ at k3,387,0.03101,0.00517,0.05685,,,
+H4b_ko_acc_drop_ref,qwen3-4b,weight Δ at k3,387,0.00775,-0.01292,0.03101,,,
+H4b_ko_acc_drop_ref,qwen3-4b,KV Δ at k10,387,0.05426,0.02067,0.08786,,,
+H4b_ko_acc_drop_ref,qwen3-4b,weight Δ at k10,387,0.00517,-0.02067,0.03101,,,
+H4b_ko_acc_drop_ref,gemma3-4b-it,KV Δ at k3,387,0.01292,-0.01292,0.04134,,,
+H4b_ko_acc_drop_ref,gemma3-4b-it,weight Δ at k3,387,0.00775,-0.01809,0.03359,,,
+H4b_ko_acc_drop_ref,gemma3-4b-it,KV Δ at k10,387,0.01034,-0.02326,0.04393,,,
+H4b_ko_acc_drop_ref,gemma3-4b-it,weight Δ at k10,387,0.09044,0.0491,0.1292,,,
+H4b_ko_gap_inc,qwen3-4b,KV q4_0: Δ(k10)−Δ(k3),387,-0.02584,-0.08527,0.03359,0.407,1.0,False
+H4b_ko_gap_inc,qwen3-4b,weight Q4_K_M: Δ(k10)−Δ(k3),387,-0.02584,-0.08786,0.03618,0.399,1.0,False
+H4b_ko_gap_inc,qwen3-4b,slope KV − slope weight,387,0.0,-0.06718,0.06718,1.0,1.0,False
+H4b_ko_gap_inc,gemma3-4b-it,KV q4_0: Δ(k10)−Δ(k3),387,0.05426,-0.00258,0.1137,0.072,0.36,False
+H4b_ko_gap_inc,gemma3-4b-it,weight Q4_K_M: Δ(k10)−Δ(k3),387,-0.03876,-0.09567,0.0259,0.243,0.972,False
+H4b_ko_gap_inc,gemma3-4b-it,slope KV − slope weight,387,0.09302,0.02326,0.16021,0.008,0.048,True
+H4b_ko_gap_inc_ref,qwen3-4b,KV Δ at k3,387,0.01292,-0.02584,0.04916,,,
+H4b_ko_gap_inc_ref,qwen3-4b,weight Δ at k3,387,0.16796,0.12145,0.21447,,,
+H4b_ko_gap_inc_ref,qwen3-4b,KV Δ at k10,387,-0.01292,-0.0646,0.03618,,,
+H4b_ko_gap_inc_ref,qwen3-4b,weight Δ at k10,387,0.14212,0.09561,0.18605,,,
+H4b_ko_gap_inc_ref,gemma3-4b-it,KV Δ at k3,387,0.00775,-0.02842,0.04393,,,
+H4b_ko_gap_inc_ref,gemma3-4b-it,weight Δ at k3,387,0.01034,-0.03101,0.05168,,,
+H4b_ko_gap_inc_ref,gemma3-4b-it,KV Δ at k10,387,0.06202,0.01292,0.11111,,,
+H4b_ko_gap_inc_ref,gemma3-4b-it,weight Δ at k10,387,-0.02842,-0.07752,0.01809,,,
+H4b_en_acc_drop,qwen3-4b,KV q4_0: Δ(k10)−Δ(k3),117,0.05983,0.01709,0.11111,0.006,0.036,True
+H4b_en_acc_drop,qwen3-4b,weight Q4_K_M: Δ(k10)−Δ(k3),117,0.03419,-0.00855,0.07692,0.137,0.548,False
+H4b_en_acc_drop,qwen3-4b,slope KV − slope weight,117,0.02564,-0.01709,0.06838,0.316,0.632,False
+H4b_en_acc_drop,gemma3-4b-it,KV q4_0: Δ(k10)−Δ(k3),117,-0.05128,-0.11966,0.01709,0.161,0.548,False
+H4b_en_acc_drop,gemma3-4b-it,weight Q4_K_M: Δ(k10)−Δ(k3),117,0.04274,-0.05128,0.1453,0.432,0.632,False
+H4b_en_acc_drop,gemma3-4b-it,slope KV − slope weight,117,-0.09402,-0.19658,0.0,0.073,0.365,False
+H4b_en_acc_drop_ref,qwen3-4b,KV Δ at k3,117,-0.01709,-0.04274,0.0,,,
+H4b_en_acc_drop_ref,qwen3-4b,weight Δ at k3,117,-0.02564,-0.05983,0.0,,,
+H4b_en_acc_drop_ref,qwen3-4b,KV Δ at k10,117,0.04274,0.00855,0.08547,,,
+H4b_en_acc_drop_ref,qwen3-4b,weight Δ at k10,117,0.00855,-0.01709,0.04274,,,
+H4b_en_acc_drop_ref,gemma3-4b-it,KV Δ at k3,117,0.00855,-0.03419,0.05128,,,
+H4b_en_acc_drop_ref,gemma3-4b-it,weight Δ at k3,117,-0.04274,-0.10256,0.00855,,,
+H4b_en_acc_drop_ref,gemma3-4b-it,KV Δ at k10,117,-0.04274,-0.09402,0.00855,,,
+H4b_en_acc_drop_ref,gemma3-4b-it,weight Δ at k10,117,0.0,-0.06838,0.07692,,,
+H4b_en_gap_inc,qwen3-4b,KV q4_0: Δ(k10)−Δ(k3),117,-0.08547,-0.18803,0.01709,0.118,0.59,False
+H4b_en_gap_inc,qwen3-4b,weight Q4_K_M: Δ(k10)−Δ(k3),117,0.01709,-0.07692,0.11111,0.79,1.0,False
+H4b_en_gap_inc,qwen3-4b,slope KV − slope weight,117,-0.10256,-0.21368,0.00855,0.092,0.552,False
+H4b_en_gap_inc,gemma3-4b-it,KV q4_0: Δ(k10)−Δ(k3),117,0.00855,-0.08547,0.11132,0.938,1.0,False
+H4b_en_gap_inc,gemma3-4b-it,weight Q4_K_M: Δ(k10)−Δ(k3),117,0.01709,-0.11111,0.15385,0.863,1.0,False
+H4b_en_gap_inc,gemma3-4b-it,slope KV − slope weight,117,-0.00855,-0.1453,0.12842,0.937,1.0,False
+H4b_en_gap_inc_ref,qwen3-4b,KV Δ at k3,117,-0.01709,-0.08547,0.05128,,,
+H4b_en_gap_inc_ref,qwen3-4b,weight Δ at k3,117,-0.00855,-0.07692,0.05128,,,
+H4b_en_gap_inc_ref,qwen3-4b,KV Δ at k10,117,-0.10256,-0.18803,-0.02564,,,
+H4b_en_gap_inc_ref,qwen3-4b,weight Δ at k10,117,0.00855,-0.06004,0.07692,,,
+H4b_en_gap_inc_ref,gemma3-4b-it,KV Δ at k3,117,0.02564,-0.05983,0.10256,,,
+H4b_en_gap_inc_ref,gemma3-4b-it,weight Δ at k3,117,0.05983,-0.03419,0.1453,,,
+H4b_en_gap_inc_ref,gemma3-4b-it,KV Δ at k10,117,0.03419,-0.04274,0.11132,,,
+H4b_en_gap_inc_ref,gemma3-4b-it,weight Δ at k10,117,0.07692,-0.02564,0.17949,,,
+H4c_acc_drop_ko_minus_en,qwen3-4b,Q8_0/q8_0 vs Q8_0/f16,117,0.0114,0.00285,0.02279,0.028,0.14,False
+H4c_acc_drop_ko_minus_en,qwen3-4b,Q8_0/q4_0 vs Q8_0/f16,117,0.05413,0.01709,0.08832,0.007,0.042,True
+H4c_acc_drop_ko_minus_en,qwen3-4b,Q4_K_M/q4_0 vs Q4_K_M/f16,117,0.01709,-0.02856,0.06268,0.439,1.0,False
+H4c_acc_drop_ko_minus_en,gemma3-4b-it,Q8_0/q8_0 vs Q8_0/f16,117,0.00285,-0.0114,0.01709,0.745,1.0,False
+H4c_acc_drop_ko_minus_en,gemma3-4b-it,Q8_0/q4_0 vs Q8_0/f16,117,0.02279,-0.01709,0.06268,0.33,1.0,False
+H4c_acc_drop_ko_minus_en,gemma3-4b-it,Q4_K_M/q4_0 vs Q4_K_M/f16,117,-0.00285,-0.04843,0.03989,0.897,1.0,False
+H4c_gap_inc_ko_minus_en,qwen3-4b,Q8_0/q8_0 vs Q8_0/f16,117,-0.01709,-0.03704,0.00285,0.112,0.56,False
+H4c_gap_inc_ko_minus_en,qwen3-4b,Q8_0/q4_0 vs Q8_0/f16,117,0.0057,-0.05983,0.07123,0.869,1.0,False
+H4c_gap_inc_ko_minus_en,qwen3-4b,Q4_K_M/q4_0 vs Q4_K_M/f16,117,0.09117,0.01425,0.16239,0.014,0.084,False
+H4c_gap_inc_ko_minus_en,gemma3-4b-it,Q8_0/q8_0 vs Q8_0/f16,117,0.0057,-0.01994,0.03134,0.729,1.0,False
+H4c_gap_inc_ko_minus_en,gemma3-4b-it,Q8_0/q4_0 vs Q8_0/f16,117,0.0057,-0.06838,0.07407,0.873,1.0,False
+H4c_gap_inc_ko_minus_en,gemma3-4b-it,Q4_K_M/q4_0 vs Q4_K_M/f16,117,-0.00855,-0.07977,0.06553,0.841,1.0,False

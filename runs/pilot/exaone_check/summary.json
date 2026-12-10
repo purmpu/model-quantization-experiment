@@ -1,0 +1,299 @@
+{
+  "stage": "pilot/exaone_check",
+  "decisions": [
+    "㉓",
+    "㊾"
+  ],
+  "template": "T1",
+  "gguf": "exaone3.5-2.4b-F16.gguf",
+  "hf_env": {
+    "transformers": "5.1.0",
+    "torch": "2.14.1+cu130",
+    "dtype": "float16"
+  },
+  "n": 30,
+  "exact_match": 26,
+  "mean_common_prefix_ratio": 0.9306259479349791,
+  "first_divergence": [
+    {
+      "item_id": "PL-12",
+      "common_prefix": 13,
+      "hf_n_out": 164,
+      "gguf_n_out": 64,
+      "hf_output": "스포츠윤리센터의 여비규정에 따르면, 동일지역에 장기간 체재하는 경우의 일비 및 숙박비는 다음과 같이 감액됩니다:\n\n- 15일을 초과할 때: 초과일수에 대해 정액의 1할 감액\n- 30일을 초과할 때: 초과일수에 대해 정액의 **2할** 감액\n- 60일을 초과할 때: 초과일수에 대해 정액의 3할 감액\n\n따라서, 스포츠윤리센터에서 같은 지역에 장기 체재하는 경우, **30일을 초과한 일수에 대한 일비와 숙박비는 정액의 2할**을 감액합니다.\n\n[근거: 문서 3, 조항 3]",
+      "gguf_output": "스포츠윤리센터의 여비규정에 따르면, 같은 지역에 장기 체재하는 경우 30일을 초과한 일수에 대한 일비와 숙박비는 정액의 **2할**을 감액합니다.\n\n[근거: 문서 3, 조항 제3항]"
+    },
+    {
+      "item_id": "PL-15",
+      "common_prefix": 19,
+      "hf_n_out": 127,
+      "gguf_n_out": 61,
+      "hf_output": "여수광양항만공사의 여비규정에 따르면, \"가\"지역의 국외이전비는 별표 4에 따라 다음과 같이 지급됩니다:\n\n| 구분 | 1·2급직원 | 3급이하 및 계약직 | 비고 |\n| --- | --- | --- | --- |\n| 가 | 5,000 | 4,000 |  |\n\n따라서, 3급 이하 직원의 \"가\"지역 국외이전비는 **4,000**입니다. [근거: 문서 3, 별표 4]",
+      "gguf_output": "여수광양항만공사의 여비규정에 따르면, \"가\"지역 국외이전비는 3급 이하 및 계약직 직원에게는 4,000＄로 명시되어 있습니다. [근거: 문서 3, 별표 4]"
+    },
+    {
+      "item_id": "PL-17",
+      "common_prefix": 44,
+      "hf_n_out": 48,
+      "gguf_n_out": 52,
+      "hf_output": "여수광양항만공사 1급 이하 직원의 국내 출장 일비(1일당)는 **25,000원**입니다. [근거: 문서 9, 별표 1 제2호]",
+      "gguf_output": "여수광양항만공사 1급 이하 직원의 국내 출장 일비(1일당)는 **25,000원**입니다. [근거: 문서 9, 별표 1의 국내출장여비 적용 기준]"
+    },
+    {
+      "item_id": "PL-29",
+      "common_prefix": 27,
+      "hf_n_out": 31,
+      "gguf_n_out": 32,
+      "hf_output": "문서에 해당 질문에 대한 정보가 포함되어 있지 않습니다. 따라서 답변을 제공할 수 없습니다. [문서에 없음]",
+      "gguf_output": "문서에 해당 질문에 대한 정보가 포함되어 있지 않습니다. 따라서 답변을 제공할 수 없습니다. [문서 번호: 없음]"
+    }
+  ],
+  "tokenize_same": 30,
+  "tokenize_rows": [
+    {
+      "item_id": "PL-01",
+      "hf_len": 941,
+      "llamacpp_len": 941,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-02",
+      "hf_len": 1978,
+      "llamacpp_len": 1978,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-03",
+      "hf_len": 1491,
+      "llamacpp_len": 1491,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-04",
+      "hf_len": 2868,
+      "llamacpp_len": 2868,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-05",
+      "hf_len": 1517,
+      "llamacpp_len": 1517,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-06",
+      "hf_len": 1465,
+      "llamacpp_len": 1465,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-07",
+      "hf_len": 1671,
+      "llamacpp_len": 1671,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-08",
+      "hf_len": 1843,
+      "llamacpp_len": 1843,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-09",
+      "hf_len": 1721,
+      "llamacpp_len": 1721,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-10",
+      "hf_len": 2758,
+      "llamacpp_len": 2758,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-11",
+      "hf_len": 3565,
+      "llamacpp_len": 3565,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-12",
+      "hf_len": 2026,
+      "llamacpp_len": 2026,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-13",
+      "hf_len": 1515,
+      "llamacpp_len": 1515,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-14",
+      "hf_len": 2595,
+      "llamacpp_len": 2595,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-15",
+      "hf_len": 3306,
+      "llamacpp_len": 3306,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-16",
+      "hf_len": 4985,
+      "llamacpp_len": 4985,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-17",
+      "hf_len": 4008,
+      "llamacpp_len": 4008,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-18",
+      "hf_len": 3361,
+      "llamacpp_len": 3361,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-19",
+      "hf_len": 2696,
+      "llamacpp_len": 2696,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-20",
+      "hf_len": 4594,
+      "llamacpp_len": 4594,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-21",
+      "hf_len": 3772,
+      "llamacpp_len": 3772,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-22",
+      "hf_len": 2354,
+      "llamacpp_len": 2354,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-23",
+      "hf_len": 2378,
+      "llamacpp_len": 2378,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-24",
+      "hf_len": 2162,
+      "llamacpp_len": 2162,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-25",
+      "hf_len": 2287,
+      "llamacpp_len": 2287,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-26",
+      "hf_len": 3447,
+      "llamacpp_len": 3447,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-27",
+      "hf_len": 4158,
+      "llamacpp_len": 4158,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-28",
+      "hf_len": 3088,
+      "llamacpp_len": 3088,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-29",
+      "hf_len": 1581,
+      "llamacpp_len": 1581,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    },
+    {
+      "item_id": "PL-30",
+      "hf_len": 1927,
+      "llamacpp_len": 1927,
+      "same": true,
+      "first_diff": null,
+      "context": null
+    }
+  ],
+  "packages_ragex": {
+    "transformers": "5.19.0",
+    "torch": "2.14.1+cu130"
+  },
+  "created": "2026-10-14T18:46:42"
+}

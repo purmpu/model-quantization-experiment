@@ -1,0 +1,41 @@
+﻿analysis,model,outcome,term,coef_logodds,sd,z,p_approx,p_holm,sig_holm_05
+H4-b cond×k (ko),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-0.00416,0.21403,-0.01943,0.9845,1.0,False
+H4-b cond×k (ko),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",-0.2544,0.1884,-1.35036,0.1769,0.69386,False
+H4-b cond×k (ko),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",0.15032,0.23639,0.6359,0.52484,1.0,False
+H4-b cond×k (ko),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",-0.27049,0.19872,-1.36115,0.17346,0.69386,False
+H4-b cond×k (ko),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-0.2249,0.13728,-1.63823,0.10137,0.20275,False
+H4-b cond×k (ko),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",-0.15188,0.13508,-1.12438,0.26085,0.26085,False
+H4-b cond×k (ko),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",-0.26367,0.13468,-1.95779,0.05026,0.15077,False
+H4-b cond×k (ko),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",-0.76029,0.15039,-5.05542,0.0,0.0,True
+H4-b cond×k (ko),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-0.93475,0.1587,-5.88984,0.0,0.0,True
+H4-b cond×k (ko),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",0.0334,0.18607,0.17949,0.85756,0.85756,False
+H4-b cond×k (ko),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",-0.59924,0.1801,-3.32718,0.00088,0.00263,True
+H4-b cond×k (ko),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",0.46473,0.22555,2.06045,0.03936,0.07871,False
+H4-b cond×k (ko),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-0.25527,0.13357,-1.91114,0.05599,0.11197,False
+H4-b cond×k (ko),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",0.41247,0.13923,2.96248,0.00305,0.01221,True
+H4-b cond×k (ko),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",-0.30368,0.13225,-2.29631,0.02166,0.06497,False
+H4-b cond×k (ko),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",-0.02377,0.13312,-0.17857,0.85827,0.85827,False
+H4-b cond×k (en),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-1.07119,0.68924,-1.55417,0.12014,0.36043,False
+H4-b cond×k (en),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",-1.86615,0.4898,-3.80999,0.00014,0.00056,True
+H4-b cond×k (en),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",0.07636,1.01439,0.07528,0.93999,1.0,False
+H4-b cond×k (en),qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",0.52666,0.97299,0.54128,0.58832,1.0,False
+H4-b cond×k (en),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",0.18262,0.25957,0.70356,0.48171,0.96342,False
+H4-b cond×k (en),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",-0.58811,0.25192,-2.33448,0.01957,0.07828,False
+H4-b cond×k (en),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",0.03351,0.2519,0.13302,0.89418,0.96342,False
+H4-b cond×k (en),qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",-0.39788,0.25278,-1.57401,0.11548,0.34645,False
+H4-b cond×k (en),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",-0.62506,0.35018,-1.78498,0.07426,0.1605,False
+H4-b cond×k (en),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",0.7793,0.4036,1.93086,0.0535,0.1605,False
+H4-b cond×k (en),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",-1.184,0.32944,-3.59399,0.00033,0.0013,True
+H4-b cond×k (en),gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",0.12041,0.36717,0.32795,0.74295,0.74295,False
+H4-b cond×k (en),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.10]",0.17192,0.23051,0.74582,0.45577,0.91155,False
+H4-b cond×k (en),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.10]",0.10877,0.22614,0.48099,0.63053,0.91155,False
+H4-b cond×k (en),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q4_K_M/f16]:C(k, Treatment(""3""))[T.5]",-0.43701,0.22253,-1.9638,0.04955,0.14866,False
+H4-b cond×k (en),gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(k, Treatment(""3""))[T.5]",-0.48742,0.22324,-2.18339,0.02901,0.11603,False
+H4-c cond×lang,qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(lang, Treatment(""en""))[T.ko]",-0.87076,0.19947,-4.36541,1e-05,3e-05,True
+H4-c cond×lang,qwen3-4b,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q8_0]:C(lang, Treatment(""en""))[T.ko]",-0.66243,0.23096,-2.86811,0.00413,0.00413,True
+H4-c cond×lang,qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(lang, Treatment(""en""))[T.ko]",-0.02215,0.14395,-0.15385,0.87773,0.87773,False
+H4-c cond×lang,qwen3-4b,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q8_0]:C(lang, Treatment(""en""))[T.ko]",-0.1292,0.13844,-0.9332,0.35072,0.70144,False
+H4-c cond×lang,gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(lang, Treatment(""en""))[T.ko]",-0.36102,0.21743,-1.66036,0.09684,0.19369,False
+H4-c cond×lang,gemma3-4b-it,correct,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q8_0]:C(lang, Treatment(""en""))[T.ko]",-0.05764,0.22243,-0.25913,0.79554,0.79554,False
+H4-c cond×lang,gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q4_0]:C(lang, Treatment(""en""))[T.ko]",0.03827,0.13557,0.28226,0.77775,1.0,False
+H4-c cond×lang,gemma3-4b-it,gap,"C(cond, Treatment(""Q8_0/f16""))[T.Q8_0/q8_0]:C(lang, Treatment(""en""))[T.ko]",0.03749,0.13533,0.27705,0.78174,1.0,False
